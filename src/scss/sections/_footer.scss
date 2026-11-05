@@ -29,12 +29,19 @@
 }
 
 .footer-brand-name {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 0.6rem;
-    color: $white !important;
-    font-size: 1.5rem;
-    font-weight: $font-weight-bold;
-    letter-spacing: 0.04em;
+    padding: 0.25rem 0.4rem;
+    border-radius: 0.3rem;
+    background-color: #f8f9fb;
+}
+
+.footer-brand-logo {
+    display: block;
+    width: 6rem;
+    height: auto;
 }
 
 .footer-company-name {

@@ -1,56 +1,90 @@
-//
-// Shared hero for inner pages
-//
+// Shared light heading area for the four main inner pages.
+body[data-page='about'] #mainNav,
+body[data-page='products'] #mainNav,
+body[data-page='industries'] #mainNav,
+body[data-page='contact'] #mainNav {
+    background-color: $navy;
+}
 
 .subpage-hero {
-    display: flex;
-    align-items: center;
-    min-height: 22rem;
-    padding: 7rem 0 3.5rem;
-    text-align: center;
-    color: $white;
-    background-image: linear-gradient(rgba($navy, 0.82), rgba($navy, 0.72)), url("../assets/img/header-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-
-    .container {
-        width: 100%;
-    }
+    padding: 12rem 0 1.5rem;
+    background-color: #f8f9fb;
+    color: $navy;
+    text-align: left;
 
     .subpage-hero-subheading {
-        font-size: 1.25rem;
-        font-style: italic;
-        line-height: 1.5rem;
-        margin-bottom: 1rem;
-        font-family: $subheadings-font-family;
+        margin-bottom: 0.8rem;
+        color: $primary;
+        font-family: $headings-font-family;
+        font-size: 0.8rem;
+        font-weight: $font-weight-bold;
+        letter-spacing: 0.12em;
+        line-height: 1.5;
+        text-transform: uppercase;
     }
 
     .subpage-hero-heading {
-        font-size: 3rem;
-        margin-bottom: 1rem;
+        max-width: 45rem;
+        margin: 0 0 1rem;
+        color: $navy;
         font-family: $headings-font-family;
+        font-size: clamp(2.2rem, 4vw, 3.5rem);
+        font-weight: $font-weight-bold;
+        line-height: 1.15;
     }
 
     .subpage-hero-copy {
         max-width: 42rem;
-        margin-bottom: 0;
-        color: rgba($white, 0.85);
+        margin: 0;
+        color: #495463;
+        font-size: 1.05rem;
+        line-height: 1.7;
     }
 }
 
-@include media-breakpoint-up(md) {
+body[data-page='about'] .subpage-hero-copy,
+body[data-page='products'] .subpage-hero-copy {
+    max-width: none;
+}
+
+body[data-page='contact'] .subpage-hero {
+    text-align: center;
+
+    .subpage-hero-heading,
+    .subpage-hero-copy {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+body[data-page='about'] .about-page,
+body[data-page='products'] .product-center {
+    background: $white;
+}
+
+// Keep the first content block close to the new, shorter heading area.
+body[data-page='about'] .about-page {
+    padding-top: 0;
+
+    .about-who-we-are {
+        padding-top: 3rem;
+    }
+}
+
+body[data-page='products'] .product-center,
+body[data-page='industries'] .industries-page,
+body[data-page='contact'] section#contact {
+    padding-top: 3rem;
+}
+
+@include media-breakpoint-down(lg) {
     .subpage-hero {
-        min-height: 30rem;
-        padding: 9rem 0 4.5rem;
+        padding-top: 9rem;
+    }
+}
 
-        .subpage-hero-subheading {
-            font-size: 1.75rem;
-            line-height: 2rem;
-        }
-
-        .subpage-hero-heading {
-            font-size: 4rem;
-        }
+@include media-breakpoint-down(sm) {
+    .subpage-hero {
+        padding-top: 8.5rem;
     }
 }

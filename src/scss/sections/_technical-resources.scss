@@ -42,6 +42,28 @@ body.resource-category-page #mainNav {
     line-height: 1.7;
 }
 
+body.technical-resources-page {
+    .technical-resources {
+        padding-top: 0;
+        background-color: $white;
+    }
+
+    .technical-resources-heading {
+        max-width: none;
+        margin-bottom: 0;
+        padding: 12rem 0 1.5rem;
+        background-color: #f8f9fb;
+    }
+
+    .technical-resources-intro {
+        max-width: none;
+    }
+
+    .technical-resources-grid {
+        margin-top: 3rem;
+    }
+}
+
 .technical-resources-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -140,6 +162,10 @@ body.resource-category-page #mainNav {
 }
 
 @media (max-width: 991.98px) {
+    body.technical-resources-page .technical-resources-heading {
+        padding-top: 9rem;
+    }
+
     .technical-resources {
         padding-top: 9rem;
     }
@@ -154,6 +180,10 @@ body.resource-category-page #mainNav {
 }
 
 @media (max-width: 575.98px) {
+    body.technical-resources-page .technical-resources-heading {
+        padding-top: 8.5rem;
+    }
+
     .technical-resources {
         padding: 8.5rem 0 4.5rem;
     }

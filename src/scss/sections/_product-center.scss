@@ -529,6 +529,13 @@
 
 @include media-breakpoint-down(xl) {
     .product-center {
+        html[lang='zh-CN'] & {
+            .product-overview-title-zh,
+            .product-overview-text-zh {
+                white-space: normal;
+            }
+        }
+
         .product-directory-layout {
             grid-template-columns: minmax(230px, 280px) minmax(0, 1fr);
         }

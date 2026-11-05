@@ -40,11 +40,12 @@ html(lang='en')
     body.technical-resources-page(data-page=currentPage, data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
         include includes/site-nav.pug
         main.technical-resources
-            .container
-                header.technical-resources-heading
+            header.technical-resources-heading
+                .container
                     p.technical-resources-eyebrow(data-i18n='resources.eyebrow', data-en='Resources', data-zh='技术支持') Resources
                     h1(data-i18n='resources.title', data-en='Technical Resources', data-zh='技术资料') Technical Resources
                     p.technical-resources-intro(data-i18n='resources.intro', data-en='Find practical reference material for selecting and sourcing industrial sealing products.', data-zh='查找工业密封产品选型与采购所需的实用参考资料。') Find practical reference material for selecting and sourcing industrial sealing products.
+            .container
                 .technical-resources-grid
                     each card in resourceCards
                         a.technical-resource-card(href=card.href)
