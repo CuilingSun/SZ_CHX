@@ -1,0 +1,315 @@
+-
+    // Product-specific content for the shared procurement layout. Do not treat a
+    // supplier reference PDF as a specification for every item in a category.
+    const row = (labelEn, labelZh, valueEn, valueZh) => ({ labelEn, labelZh, valueEn, valueZh })
+    const neutralDocumentEn = 'For product selection, share a part number, drawing or required dimensions with CHX.'
+    const neutralDocumentZh = '选型时可提供型号、图纸或所需尺寸，便于核对对应产品。'
+    const catalog = {
+        'automotive-oil-seals': {
+            en: 'Oil seals for rotating shafts in vehicle assemblies, including transmission and wheel-end positions.',
+            zh: '用于车辆传动及轮端等旋转轴部位的油封。',
+            specs: [
+                row('Product type', '产品类型', 'Automotive shaft oil seal', '汽车用轴封'),
+                row('Application', '应用部位', 'Vehicle transmission and wheel-end assemblies', '车辆传动及轮端总成'),
+                row('Sealing role', '密封用途', 'Lubricant retention and external contaminant exclusion', '保持润滑介质并阻挡外部污染物')
+            ]
+        },
+        'combined-oil-seals': {
+            en: 'Combined oil seals bring lubricant sealing and contaminant exclusion into one rotary shaft assembly.',
+            zh: '组合油封将润滑介质密封与外部防污染功能结合于同一旋转轴组件。',
+            specs: [
+                row('Product type', '产品类型', 'Combined rotary shaft oil seal', '组合式旋转轴油封'),
+                row('Construction', '结构形式', 'Integrated sealing and exclusion elements', '密封与防污染元件组合结构'),
+                row('Application', '应用部位', 'Rotary shafts in industrial or vehicle assemblies', '工业设备或车辆总成的旋转轴部位')
+            ]
+        },
+        'composite-seal-rings': {
+            en: 'Composite seal rings combine sealing elements within one installation space for static joints and assemblies.',
+            zh: '复合密封圈将密封元件组合在同一安装空间，用于静态连接及装配部位。',
+            specs: [
+                row('Product type', '产品类型', 'Composite sealing ring', '复合密封圈'),
+                row('Construction', '结构形式', 'Combined elastomer or support elements, depending on the design', '按结构组合弹性体或支撑元件'),
+                row('Application', '应用部位', 'Static sealing interfaces and compact assemblies', '静态密封接触面及紧凑型装配部位')
+            ]
+        },
+        'dh-dust-seals': {
+            en: 'DH dust seals wipe contaminants from a reciprocating hydraulic rod at the cylinder entry.',
+            zh: 'DH 防尘圈用于液压缸活塞杆入口，刮除往复运动带入的外部污染物。',
+            specs: [
+                row('Product type', '产品类型', 'DH wiper / dust seal', 'DH 型防尘圈'),
+                row('Sealing position', '安装位置', 'Hydraulic cylinder rod entry', '液压缸活塞杆入口'),
+                row('Function', '主要作用', 'Dust and surface contaminant exclusion', '阻挡粉尘及杆表面污染物')
+            ]
+        },
+        'ed-rings': {
+            en: 'ED rings provide static sealing at threaded hydraulic fittings, ports and connectors.',
+            zh: 'ED 圈用于液压螺纹接头、油口及连接件的静态密封。',
+            specs: [
+                row('Product type', '产品类型', 'ED sealing ring', 'ED 密封圈'),
+                row('Application', '应用部位', 'Threaded hydraulic fittings, ports and connectors', '液压螺纹接头、油口及连接件'),
+                row('Reference dimensions', '资料尺寸', 'Profile and size entries in the linked ED reference', '所附 ED 资料中的截面及规格尺寸')
+            ],
+            docEn: 'The ED reference PDF contains a profile drawing and a size table.',
+            docZh: 'ED 参考 PDF 含截面示意图及规格尺寸表。'
+        },
+        'elastomer-elements': {
+            en: 'Elastomer elements are replaceable inserts used in flexible shaft couplings.',
+            zh: '弹性体元件是挠性轴联轴器中的可更换嵌件。',
+            specs: [
+                row('Component type', '部件类型', 'Elastomer coupling element', '联轴器弹性体元件'),
+                row('Application', '应用部位', 'Flexible shaft couplings', '挠性轴联轴器'),
+                row('Function', '主要作用', 'Torque transfer with torsional compliance', '传递扭矩并提供扭转柔性')
+            ]
+        },
+        'flat-washers': {
+            en: 'Flat washers distribute fastening load and provide spacing in mechanical assemblies.',
+            zh: '平垫圈用于机械装配中的紧固载荷分配与间隔调整。',
+            specs: [
+                row('Component type', '部件类型', 'Flat washer', '平垫圈'),
+                row('Application', '应用部位', 'Bolted mechanical joints', '螺栓连接的机械装配部位'),
+                row('Selection dimensions', '选型尺寸', 'Inner diameter, outer diameter and thickness', '内径、外径及厚度')
+            ]
+        },
+        'glyd-rings': {
+            en: 'Glyd rings and step seals are used at reciprocating hydraulic piston or rod positions.',
+            zh: '格莱圈与斯特封用于液压缸活塞或活塞杆的往复运动密封。',
+            specs: [
+                row('Product type', '产品类型', 'Glyd ring / step seal', '格莱圈／斯特封'),
+                row('Sealing position', '密封位置', 'Hydraulic piston or rod', '液压活塞或活塞杆'),
+                row('Construction', '结构形式', 'PTFE-based sealing element with an elastomer energizer', 'PTFE 基密封元件配合弹性体增能圈')
+            ]
+        },
+        'guide-rings': {
+            en: 'Guide rings support and align moving pistons or rods in hydraulic cylinders.',
+            zh: '导向环用于液压缸中活塞或活塞杆的支撑与导向。',
+            specs: [
+                row('Component type', '部件类型', 'Guide / wear ring', '导向环／耐磨环'),
+                row('Installation position', '安装位置', 'Hydraulic piston or rod guide', '液压活塞或活塞杆导向部位'),
+                row('Function', '主要作用', 'Side-load support and separation of moving metal surfaces', '承受侧向载荷并隔离运动金属表面')
+            ]
+        },
+        'high-performance-composite-seals': {
+            en: 'Composite sealing assemblies for applications requiring a selected combination of sealing and support elements.',
+            zh: '用于需要组合密封元件与支撑元件的工业设备密封部位。',
+            specs: [
+                row('Product type', '产品类型', 'Composite sealing assembly', '复合密封组件'),
+                row('Construction', '结构形式', 'Sealing element with selected support or energizing components', '密封元件配合支撑或增能部件'),
+                row('Selection basis', '选型依据', 'Installation geometry and required sealing function', '安装结构与所需密封功能')
+            ]
+        },
+        'ina-oil-seals': {
+            en: 'INA-type oil seals are compact shaft seals used around bearing and transmission positions.',
+            zh: 'INA 型油封用于轴承及传动部位的紧凑型轴密封。',
+            specs: [
+                row('Product type', '产品类型', 'INA-type shaft oil seal', 'INA 型轴用油封'),
+                row('Application', '应用部位', 'Bearing and transmission assemblies', '轴承及传动总成'),
+                row('Sealing role', '密封用途', 'Lubricant retention and contaminant exclusion', '保持润滑介质并阻挡污染物')
+            ]
+        },
+        'ktr-couplings': {
+            en: 'KTR-type flexible couplings connect rotating shafts in motor, pump and gearbox drives.',
+            zh: 'KTR 型挠性联轴器用于电机、泵及减速机传动系统的轴连接。',
+            specs: [
+                row('Component type', '部件类型', 'Flexible shaft coupling', '挠性轴联轴器'),
+                row('Application', '应用部位', 'Motor, pump and gearbox drives', '电机、泵及减速机传动系统'),
+                row('Function', '主要作用', 'Torque transmission between connected shafts', '连接轴之间的扭矩传递')
+            ]
+        },
+        'o-ring-kits': {
+            en: 'O-ring kits organize sealing rings for maintenance, size selection and replacement work.',
+            zh: 'O 型圈套装将不同规格密封圈集中收纳，便于维修选型与更换。',
+            specs: [
+                row('Product type', '产品类型', 'O-ring assortment kit', 'O 型圈规格套装'),
+                row('Contents', '套装内容', 'Assorted O-ring sizes; exact assortment follows the selected kit', '多种 O 型圈规格；具体组合以所选套装为准'),
+                row('Application', '应用场景', 'Maintenance and replacement stock', '维修更换及备件储备')
+            ],
+            docEn: 'The linked PDF is an O-ring installation and size reference, not a kit contents list.',
+            docZh: '所附 PDF 为 O 型圈安装与尺寸参考资料，并非套装明细表。'
+        },
+        'o-rings': {
+            en: 'O-rings are circular-section seals used in static joints and selected moving assemblies.',
+            zh: 'O 型圈为圆形截面密封件，用于静态连接及部分运动密封部位。',
+            specs: [
+                row('Product type', '产品类型', 'Circular-section O-ring', '圆形截面 O 型圈'),
+                row('Materials in reference', '资料所列材料', 'NBR, FKM, VMQ, HNBR and EPDM', 'NBR、FKM、VMQ、HNBR 及 EPDM'),
+                row('Size parameters', '尺寸参数', 'Inner diameter and cross-section diameter', '内径与截面线径'),
+                row('Installation reference', '安装参考', 'Radial and axial groove dimensions in the linked PDF', '所附 PDF 中的径向及轴向沟槽尺寸')
+            ],
+            docEn: 'The O-ring reference PDF includes installation diagrams, groove dimensions and size tables.',
+            docZh: 'O 型圈参考 PDF 含安装示意、沟槽尺寸及规格表。'
+        },
+        'ptfe-composite-seals': {
+            en: 'PTFE composite seals combine a PTFE-based sealing element with supporting or energizing parts.',
+            zh: 'PTFE 复合密封由 PTFE 基密封元件配合支撑或增能部件构成。',
+            specs: [
+                row('Product type', '产品类型', 'PTFE composite seal', 'PTFE 复合密封'),
+                row('Construction', '结构形式', 'PTFE-based element with support or elastomer energizer', 'PTFE 基元件配合支撑件或弹性体增能圈'),
+                row('Application', '应用部位', 'Hydraulic or process-equipment sealing positions', '液压或过程设备密封部位')
+            ]
+        },
+        'ptfe-seal-rings': {
+            en: 'PTFE seal rings are used where a PTFE sealing surface is specified for a joint or moving interface.',
+            zh: 'PTFE 密封圈用于指定采用 PTFE 密封表面的连接或运动部位。',
+            specs: [
+                row('Product type', '产品类型', 'PTFE sealing ring', 'PTFE 密封圈'),
+                row('Base material', '基材', 'PTFE', 'PTFE'),
+                row('Application', '应用部位', 'Static or selected dynamic sealing interfaces', '静态或选定的动态密封接触面')
+            ]
+        },
+        'rubber-products': {
+            en: 'Rubber components for sealing, cushioning and protection in industrial assemblies.',
+            zh: '用于工业装配中密封、缓冲及防护的橡胶部件。',
+            specs: [
+                row('Product category', '产品类别', 'Industrial rubber component', '工业橡胶部件'),
+                row('Functions', '应用功能', 'Sealing, cushioning or protection, according to the part design', '按部件结构用于密封、缓冲或防护'),
+                row('Selection inputs', '选型依据', 'Drawing, sample or required installation dimensions', '图纸、样品或所需安装尺寸')
+            ]
+        },
+        'spring-seals': {
+            en: 'Spring-energized seals use a spring to maintain contact at static or moving sealing interfaces.',
+            zh: '弹簧蓄能密封件借助弹簧在静态或运动密封界面保持接触。',
+            specs: [
+                row('Product type', '产品类型', 'Spring-energized seal', '弹簧蓄能密封件'),
+                row('Construction', '结构形式', 'PTFE-based jacket with a metallic spring energizer', 'PTFE 基密封套配合金属弹簧'),
+                row('Application', '应用部位', 'Static or dynamic sealing interfaces', '静态或动态密封接触面')
+            ]
+        },
+        'steering-gear-oil-seals': {
+            en: 'Oil seals for shaft positions in vehicle steering assemblies.',
+            zh: '用于车辆转向系统轴部位的油封。',
+            specs: [
+                row('Product type', '产品类型', 'Steering gear oil seal', '方向机油封'),
+                row('Application', '应用部位', 'Vehicle steering shaft assemblies', '车辆转向轴总成'),
+                row('Sealing role', '密封用途', 'Fluid retention and contaminant exclusion', '保持工作介质并阻挡污染物')
+            ]
+        },
+        'step-seals': {
+            en: 'Step seals are used for reciprocating rod or piston sealing in hydraulic cylinders.',
+            zh: '斯特封用于液压缸活塞杆或活塞的往复运动密封。',
+            specs: [
+                row('Product type', '产品类型', 'Step seal', '斯特封'),
+                row('Sealing position', '密封位置', 'Hydraulic rod or piston', '液压活塞杆或活塞'),
+                row('Construction', '结构形式', 'PTFE-based sealing element with an elastomer energizer', 'PTFE 基密封元件配合弹性体增能圈')
+            ]
+        },
+        'tc-oil-seals': {
+            en: 'TC oil seals use a double-lip structure around rotating shafts to retain lubricant and limit contaminant ingress.',
+            zh: 'TC 骨架油封以双唇口结构用于旋转轴部位，保持润滑介质并减少外部污染物进入。',
+            specs: [
+                row('Oil seal type', '油封类型', 'TC radial shaft seal', 'TC 型径向轴封'),
+                row('Lip construction', '唇口结构', 'Primary sealing lip and auxiliary dust lip with spring and metal case, as illustrated in the PDF', 'PDF 图示为主密封唇、辅助防尘唇、弹簧及金属骨架'),
+                row('Size notation', '尺寸标注', 'Inner diameter × outer diameter × width', '内径 × 外径 × 宽度'),
+                row('Application', '应用部位', 'Rotating shaft assemblies', '旋转轴总成')
+            ],
+            docEn: 'The oil-seal reference PDF includes a TC profile diagram and TC size entries. Other profiles in the file are separate references.',
+            docZh: '骨架油封参考 PDF 含 TC 截面图及 TC 规格尺寸；文件中的其他型式为独立参考。'
+        },
+        'v-rings': {
+            en: 'V-rings rotate with the shaft and seal axially against a stationary surface to exclude splash and dirt.',
+            zh: 'V 型圈随轴旋转，并与静止端面轴向接触，用于阻挡水溅和杂质。',
+            specs: [
+                row('Product type', '产品类型', 'V-type axial shaft seal', 'V 型轴向轴封'),
+                row('Contact surface', '接触方式', 'Axial lip against a stationary counterface', '轴向唇口接触静止端面'),
+                row('Application', '应用部位', 'Rotating shaft and bearing protection', '旋转轴及轴承防护'),
+                row('Reference profiles', '参考截面', 'VA and VS profiles shown in the linked PDF', '所附 PDF 展示 VA 与 VS 截面')
+            ],
+            docEn: 'The V-ring reference PDF includes VA and VS profile drawings, installation notes and size tables.',
+            docZh: 'V 型圈参考 PDF 含 VA、VS 截面图、安装说明及规格尺寸表。'
+        },
+        'va-vs-water-seals': {
+            en: 'VA and VS are V-ring-type auxiliary seals used around rotating shafts for splash and dirt exclusion.',
+            zh: 'VA 与 VS 为旋转轴部位的 V 型辅助密封，用于阻挡水溅及杂质。',
+            specs: [
+                row('Product family', '产品系列', 'VA / VS V-ring-type seals', 'VA／VS V 型密封系列'),
+                row('Sealing action', '密封方式', 'Axial contact against a stationary counterface', '与静止端面轴向接触'),
+                row('Application', '应用部位', 'Auxiliary protection at rotating shafts', '旋转轴部位的辅助防护'),
+                row('Dimensions in PDF', 'PDF 尺寸字段', 'Shaft diameter d1, inner diameter d, thickness c and installation height B1', '轴径 d1、内径 d、厚度 c 及安装高度 B1')
+            ],
+            docEn: 'The linked PDF includes VA and VS cross-sections, installation diagrams and size tables.',
+            docZh: '所附 PDF 含 VA、VS 截面图、安装示意及规格尺寸表。'
+        },
+        'va-water-seals': {
+            en: 'VA water seals are V-ring-type auxiliary shaft seals used to keep splash and dirt away from rotating assemblies.',
+            zh: 'VA 水封为 V 型辅助轴封，用于减少水溅及杂质进入旋转部位。',
+            specs: [
+                row('Reference series', '参考系列', 'VA', 'VA'),
+                row('Sealing action', '密封方式', 'Axial lip contact with a stationary counterface', '轴向唇口与静止端面接触'),
+                row('Application', '应用部位', 'Rotating shaft protection', '旋转轴防护'),
+                row('Dimensions in PDF', 'PDF 尺寸字段', 'Shaft diameter d1, inner diameter d, thickness c and installation height B1', '轴径 d1、内径 d、厚度 c 及安装高度 B1')
+            ],
+            docEn: 'The linked PDF includes a VA profile drawing, installation diagram and size entries.',
+            docZh: '所附 PDF 含 VA 截面图、安装示意及规格尺寸。'
+        },
+        'vs-water-seals': {
+            en: 'VS water seals are V-ring-type auxiliary shaft seals used to exclude splash and dirt around rotating equipment.',
+            zh: 'VS 水封为 V 型辅助轴封，用于减少旋转设备轴部位的水溅及杂质。',
+            specs: [
+                row('Reference series', '参考系列', 'VS', 'VS'),
+                row('Sealing action', '密封方式', 'Axial lip contact with a stationary counterface', '轴向唇口与静止端面接触'),
+                row('Application', '应用部位', 'Rotating shaft protection', '旋转轴防护'),
+                row('Dimensions in PDF', 'PDF 尺寸字段', 'Shaft diameter d1, inner diameter d, thickness c and installation height B1', '轴径 d1、内径 d、厚度 c 及安装高度 B1')
+            ],
+            docEn: 'The linked PDF includes a VS profile drawing, installation diagram and size entries.',
+            docZh: '所附 PDF 含 VS 截面图、安装示意及规格尺寸。'
+        },
+        'x-rings': {
+            en: 'X-rings are four-lobed sealing rings used in static joints and selected reciprocating or rotary grooves.',
+            zh: '星型圈为四唇截面密封圈，用于静态连接及部分往复或旋转沟槽。',
+            specs: [
+                row('Product type', '产品类型', 'Four-lobed X-ring', '四唇截面星型圈'),
+                row('Materials in reference', '资料所列材料', 'NBR, FKM and VMQ', 'NBR、FKM 及 VMQ'),
+                row('Size parameters', '尺寸参数', 'Inner diameter and cross-section size', '内径与截面线径'),
+                row('Installation reference', '安装参考', 'Profile and groove dimensions in the linked PDF', '所附 PDF 中的截面及沟槽尺寸')
+            ],
+            docEn: 'The X-ring reference PDF includes a profile drawing, groove dimensions and size-code tables.',
+            docZh: '星型圈参考 PDF 含截面图、沟槽尺寸及规格代码表。'
+        },
+        'y-rings': {
+            en: 'Y-rings are lip seals used at hydraulic piston or rod positions in reciprocating cylinders.',
+            zh: 'Y 型圈为用于液压缸活塞或活塞杆往复运动部位的唇形密封。',
+            specs: [
+                row('Product type', '产品类型', 'Y-profile lip seal', 'Y 型唇形密封'),
+                row('Sealing position', '密封位置', 'Hydraulic piston or rod', '液压活塞或活塞杆'),
+                row('Application', '应用场景', 'Reciprocating hydraulic cylinders', '往复运动液压缸')
+            ]
+        }
+    }
+
+    for (const [slug, seriesEn, seriesZh] of [
+        ['em-series', 'EM', 'EM'], ['eu-series', 'EU', 'EU'],
+        ['mya-series', 'MYA', 'MYA'], ['pdi-series', 'PDI', 'PDI'],
+        ['pdu-series', 'PDU', 'PDU'], ['psd-series', 'PSD', 'PSD']
+    ]) {
+        catalog[slug] = {
+            en: `${seriesEn} is a pneumatic sealing profile used in reciprocating air cylinders.`,
+            zh: `${seriesZh} 系列为用于气缸往复运动部位的气动密封截面。`,
+            specs: [
+                row('Product type', '产品类型', 'Pneumatic cylinder seal', '气缸密封件'),
+                row('Reference series', '参考系列', seriesEn, seriesZh),
+                row('Application', '应用部位', 'Reciprocating air cylinder', '往复运动气缸')
+            ]
+        }
+    }
+    catalog['pneumatic-seal-series'] = {
+        en: 'Pneumatic seal profiles for reciprocating air cylinders, including the MYA, PDU, PSD, PDI, EM and EU series.',
+        zh: '用于气缸往复运动的气动密封截面，涵盖 MYA、PDU、PSD、PDI、EM、EU 等系列。',
+        specs: [
+            row('Product family', '产品类别', 'Pneumatic cylinder seals', '气缸密封件'),
+            row('Series shown', '展示系列', 'MYA, PDU, PSD, PDI, EM and EU', 'MYA、PDU、PSD、PDI、EM、EU'),
+            row('Application', '应用部位', 'Reciprocating air cylinders', '往复运动气缸')
+        ]
+    }
+    const productContent = catalog[productSlug]
+    if (!productContent) throw new Error(`Missing product content for ${productSlug}`)
+    const productDescriptionEn = productContent.en
+    const productDescriptionZh = productContent.zh
+    const productSpecs = productContent.specs
+    const productDocumentEn = productContent.docEn || neutralDocumentEn
+    const productDocumentZh = productContent.docZh || neutralDocumentZh
+    const productStreamlined = true
+    const productTechnicalTitleEn = 'Product Technical Information'
+    const productTechnicalTitleZh = '产品技术信息'
+    const productDocumentTitleEn = 'Technical Documents'
+    const productDocumentTitleZh = '技术资料'
+    const productQuoteBottomEn = 'Request a Quote'
+    const productQuoteBottomZh = '获取报价'

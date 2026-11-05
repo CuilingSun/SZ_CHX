@@ -21,13 +21,12 @@
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Heading font-->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
     </head>
-    <body data-page="products" data-title-en="CHX - Combined Oil Seals" data-title-zh="创鸿信 - 组合油封">
+    <body class="product-procurement-page" data-page="products" data-title-en="CHX - Combined Oil Seals" data-title-zh="创鸿信 - 组合油封">
         <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
             <div class="container">
                 <a class="navbar-brand" href="home.html"><img src="assets/img/CHX_logo.png" alt="CHX logo" /></a>
@@ -40,7 +39,7 @@
                         <li class="nav-item"><a class="nav-link" href="home.html" data-i18n="nav.home" data-en="Home" data-zh="首页">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about" data-en="About" data-zh="关于我们">About</a></li>
                         <li class="nav-item"><a class="nav-link active" href="products.html" data-i18n="nav.products" data-en="Products" data-zh="产品中心">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="materials.html" data-i18n="nav.materials" data-en="Materials" data-zh="材料与特性">Materials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="technical-resources.html" data-i18n="nav.technicalResources" data-en="Technical Resources" data-zh="技术资料">Technical Resources</a></li>
                         <li class="nav-item"><a class="nav-link" href="industries.html" data-i18n="nav.industries" data-en="Industries" data-zh="应用行业">Industries</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact" data-en="Contact" data-zh="联系我们">Contact</a></li>
                         <li class="nav-item nav-language-item"><button class="nav-language-toggle" id="languageToggle" type="button" data-label-en="中文" data-label-zh="EN" aria-label="Switch language">中文</button></li>
@@ -48,57 +47,76 @@
                 </div>
             </div>
         </nav>
-        <header class="subpage-hero">
-            <div class="container">
-                <div class="subpage-hero-subheading" data-i18n="productDetail.combinedOilSeals.hero.eyebrow" data-en="Product Details" data-zh="产品详情">Product Details</div>
-                <div class="subpage-hero-heading text-uppercase" data-i18n="productDetail.combinedOilSeals.hero.title" data-en="Combined Oil Seals" data-zh="组合油封">Combined Oil Seals</div>
-                <p class="subpage-hero-copy mx-auto" data-i18n="productDetail.combinedOilSeals.hero.text" data-en="Integrated rotary sealing structures for applications that need multiple lips, better contamination control, and compact packaging." data-zh="采用集成式多唇结构的旋转密封方案，适用于需要更强防污染能力和紧凑布置的设备。">Integrated rotary sealing structures for applications that need multiple lips, better contamination control, and compact packaging.</p>
-            </div>
-        </header>
-        <section class="page-section product-detail-section">
+        <main class="product-procurement product-procurement-streamlined">
             <div class="container">
                 <a class="product-back-link" href="products.html" data-product-back-link="true">
                     <span class="product-back-icon" aria-hidden="true">←</span>
                     <span data-i18n="productDetail.back" data-en="Back to Product Center" data-zh="返回产品中心">Back to Product Center</span>
                 </a>
-                <div class="row g-5 align-items-start">
-                    <div class="col-lg-5">
-                        <div class="product-detail-media" data-product-gallery="true" data-gallery-interval="2200">
-                            <div class="product-detail-gallery-track" data-product-gallery-track="true">
-                                <div class="product-detail-gallery-slide is-active" data-product-gallery-slide="true"><img class="img-fluid" src="assets/img/portfolio/6.jpg" alt="Combined Oil Seals" data-i18n="productDetail.gallery.1.alt" data-en="Combined Oil Seals" data-zh="组合油封" /></div>
-                            </div>
+                <div class="product-procurement-hero">
+                    <div class="product-procurement-gallery" data-product-gallery="true" data-gallery-manual-only="true">
+                        <div class="product-procurement-gallery-track" data-product-gallery-track="true">
+                            <figure class="product-procurement-image product-procurement-gallery-slide is-active" data-product-gallery-slide="true"><img src="assets/img/portfolio/6.jpg" alt="Combined Oil Seals / 组合油封" loading="eager" decoding="async" /></figure>
                         </div>
                     </div>
-                    <div class="col-lg-7">
-                        <div class="product-detail-panel">
-                            <p class="product-detail-kicker" data-i18n="productDetail.label" data-en="Industrial Product" data-zh="工业产品">Industrial Product</p>
-                            <h2 class="product-detail-title" data-i18n="productDetail.title" data-en="Combined Oil Seals" data-zh="组合油封">Combined Oil Seals</h2>
-                            <p class="product-detail-lead" data-i18n="productDetail.lead" data-en="Suitable for wheel ends, heavy equipment, and industrial shafts where primary sealing and exclusion functions must work together." data-zh="适用于轮端、重载设备和工业轴系等同时需要主密封与污染隔离功能的场景。">Suitable for wheel ends, heavy equipment, and industrial shafts where primary sealing and exclusion functions must work together.</p>
-                            <p class="product-detail-description" data-i18n="productDetail.description" data-en="Combined Oil Seals use integrated lip and support structures to improve sealing life, contamination exclusion, and installation efficiency in demanding rotary equipment." data-zh="组合油封采用集成式唇口与支撑结构，可在严苛旋转设备中提升密封寿命、防污染能力和装配效率。">Combined Oil Seals use integrated lip and support structures to improve sealing life, contamination exclusion, and installation efficiency in demanding rotary equipment.</p>
-                            <div class="product-detail-feature-grid">
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature1.title" data-en="Integrated Functions" data-zh="功能集成">Integrated Functions</h3>
-                                    <p data-i18n="productDetail.feature1.text" data-en="One assembly can support both lubricant retention and exclusion of external contaminants." data-zh="单一总成即可兼顾润滑保持与外部污染隔离。">One assembly can support both lubricant retention and exclusion of external contaminants.</p>
-                                </div>
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature2.title" data-en="Heavy-Duty Protection" data-zh="重载防护">Heavy-Duty Protection</h3>
-                                    <p data-i18n="productDetail.feature2.text" data-en="Useful in applications exposed to mud, water, dust, and harsh operating environments." data-zh="适用于泥水、粉尘及复杂环境下的重载应用。">Useful in applications exposed to mud, water, dust, and harsh operating environments.</p>
-                                </div>
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature3.title" data-en="Service Efficiency" data-zh="维护效率">Service Efficiency</h3>
-                                    <p data-i18n="productDetail.feature3.text" data-en="Integrated structures can simplify replacement and improve assembly consistency." data-zh="集成结构有助于简化更换流程并提升装配一致性。">Integrated structures can simplify replacement and improve assembly consistency.</p>
-                                </div>
-                            </div>
+                    <div class="product-procurement-intro">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.eyebrow" data-en="INDUSTRIAL SEALING PRODUCTS" data-zh="工业密封产品">INDUSTRIAL SEALING PRODUCTS</p>
+                        <h1 data-i18n="productDetail.procurement.title" data-en="Combined Oil Seals" data-zh="组合油封">Combined Oil Seals</h1>
+                        <p class="product-procurement-lead" data-i18n="productDetail.procurement.description" data-en="Combined oil seals bring lubricant sealing and contaminant exclusion into one rotary shaft assembly." data-zh="组合油封将润滑介质密封与外部防污染功能结合于同一旋转轴组件。">Combined oil seals bring lubricant sealing and contaminant exclusion into one rotary shaft assembly.</p>
+                        <div class="product-procurement-hero-actions">
+                            <a class="btn btn-primary btn-xl" href="contact.html?product=Combined%20Oil%20Seals#contact" data-i18n="productDetail.procurement.quoteTop" data-en="Request a Quote" data-zh="获取报价">Request a Quote</a>
+                            <a class="product-procurement-inline-link" href="#technical-specifications" data-i18n="productDetail.procurement.viewSpecs" data-en="View technical details" data-zh="查看技术参数">View technical details</a>
                         </div>
                     </div>
                 </div>
+                <section class="product-procurement-section" id="technical-specifications">
+                    <div class="product-procurement-section-heading">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.specLabel" data-en="TECHNICAL DATA" data-zh="技术资料">TECHNICAL DATA</p>
+                        <h2 data-i18n="productDetail.procurement.specTitle" data-en="Product Technical Information" data-zh="产品技术信息">Product Technical Information</h2>
+                    </div>
+                    <div class="product-procurement-table-wrap">
+                        <table class="product-procurement-spec-table">
+                            <tbody>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec1.label" data-en="Product type" data-zh="产品类型">Product type</th>
+                                    <td data-i18n="productDetail.procurement.spec1.value" data-en="Combined rotary shaft oil seal" data-zh="组合式旋转轴油封">Combined rotary shaft oil seal</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec2.label" data-en="Construction" data-zh="结构形式">Construction</th>
+                                    <td data-i18n="productDetail.procurement.spec2.value" data-en="Integrated sealing and exclusion elements" data-zh="密封与防污染元件组合结构">Integrated sealing and exclusion elements</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec3.label" data-en="Application" data-zh="应用部位">Application</th>
+                                    <td data-i18n="productDetail.procurement.spec3.value" data-en="Rotary shafts in industrial or vehicle assemblies" data-zh="工业设备或车辆总成的旋转轴部位">Rotary shafts in industrial or vehicle assemblies</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="product-procurement-documents" id="product-documents">
+                    <div class="product-procurement-documents-copy">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.docLabel" data-en="PRODUCT DOCUMENTS" data-zh="产品资料">PRODUCT DOCUMENTS</p>
+                        <h2 data-i18n="productDetail.procurement.docTitle" data-en="Technical Documents" data-zh="技术资料">Technical Documents</h2>
+                        <p data-i18n="productDetail.procurement.docText" data-en="For product selection, share a part number, drawing or required dimensions with CHX." data-zh="选型时可提供型号、图纸或所需尺寸，便于核对对应产品。">For product selection, share a part number, drawing or required dimensions with CHX.</p>
+                    </div>
+                    <div class="product-procurement-document-actions"><button class="btn btn-outline-dark" type="button" disabled data-i18n="productDetail.procurement.preview" data-en="View PDF" data-zh="预览 PDF">View PDF</button></div>
+                </section>
+                <section class="product-procurement-quote">
+                    <div class="product-procurement-quote-copy">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.quoteLabel" data-en="SOURCING SUPPORT" data-zh="采购配套">SOURCING SUPPORT</p>
+                        <h2 data-i18n="productDetail.procurement.quoteTitle" data-en="Request a Quote" data-zh="获取产品报价">Request a Quote</h2>
+                        <p data-i18n="productDetail.procurement.quoteText" data-en="Share part number or size, material, quantity and equipment model (if available)." data-zh="请提供型号或尺寸、材料、数量及设备型号（如有）。我们可协助核对合适的采购方案。">Share part number or size, material, quantity and equipment model (if available).</p>
+                    </div>
+                    <div class="product-procurement-quote-actions"><a class="btn btn-primary btn-xl" href="contact.html?product=Combined%20Oil%20Seals#contact" data-i18n="productDetail.procurement.quoteBottom" data-en="Request a Quote" data-zh="获取报价">Request a Quote</a></div>
+                </section>
             </div>
-        </section>
+        </main>
         <footer class="footer">
             <div class="container">
                 <div class="footer-main">
                     <div class="footer-brand">
                         <a class="footer-brand-name" href="home.html" data-i18n="footer.brand" data-en="CHX" data-zh="创鸿信">CHX</a>
+                        <p class="footer-company-name" data-i18n="footer.companyName" data-en="Shenzhen CHX Industrial &amp; Trading Co., Ltd." data-zh="深圳市创鸿信工贸有限公司">Shenzhen CHX Industrial & Trading Co., Ltd.</p>
                         <p class="footer-brand-copy" data-i18n="footer.brand.copy" data-en="Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications." data-zh="为液压、气动及工业应用提供密封产品与实用解决方案。">Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications.</p>
                     </div>
                     <div class="footer-links">

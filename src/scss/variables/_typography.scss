@@ -2,18 +2,14 @@
 // Typography
 //
 
-// Override the default Bootstrap base font family
-// 
-// Roboto Slab is being used below and is brought in
-// via Google fonts in the head of src/pug/home.pug.
-// The fonts listed afterwards are fallbacks.
-
-$font-family-base: "Roboto Slab",
--apple-system,
+// Use system sans-serif fonts for body copy and technical data.
+$font-family-base: -apple-system,
 BlinkMacSystemFont,
 "Segoe UI",
 Roboto,
-"Helvetica Neue",
+"PingFang SC",
+"Microsoft YaHei",
+"Noto Sans CJK SC",
 Arial,
 sans-serif,
 "Apple Color Emoji",
@@ -23,11 +19,10 @@ sans-serif,
 
 // Override the default Bootstrap headings font family
 // 
-// Montserrat is being used below and is brought in
-// via Google fonts in the head of src/pug/home.pug.
+// Inter is loaded by the shared page head for a restrained heading style.
 // The fonts listed afterwards are fallbacks.
 
-$headings-font-family: "Montserrat",
+$headings-font-family: "Inter",
 -apple-system,
 BlinkMacSystemFont,
 "Segoe UI",

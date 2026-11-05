@@ -1,0 +1,57 @@
+-
+    const pageTitle = 'CHX - Technical Resources'
+    const pageTitleEn = pageTitle
+    const pageTitleZh = '创鸿信 - 技术资料'
+    const currentPage = 'technical-resources'
+    const resourceCards = [
+        {
+            number: '01',
+            href: 'dimensions-standards.html',
+            key: 'dimensions',
+            titleEn: 'Dimensions & Standards',
+            titleZh: '尺寸标准与规格',
+            descriptionEn: 'A guide to common seal dimension notation, size standards and specification references.',
+            descriptionZh: '了解工业密封件常见的尺寸标注、尺寸标准与规格参考。'
+        },
+        {
+            number: '02',
+            href: 'product-catalogs.html',
+            key: 'catalogs',
+            titleEn: 'Product Catalogs',
+            titleZh: '产品目录下载',
+            descriptionEn: 'Find product specifications, technical PDFs and catalogs by product category.',
+            descriptionZh: '按产品类别查找规格书、技术 PDF 与产品目录。'
+        },
+        {
+            number: '03',
+            href: 'materials.html',
+            key: 'materials',
+            titleEn: 'Materials & Properties',
+            titleZh: '材料与特性',
+            descriptionEn: 'Explore basic properties and comparisons of common sealing materials for initial selection.',
+            descriptionZh: '了解常用密封材料的基本特性、性能对比与初步选型参考。'
+        }
+    ]
+
+doctype html
+html(lang='en')
+    include includes/site-head.pug
+
+    body.technical-resources-page(data-page=currentPage, data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
+        include includes/site-nav.pug
+        main.technical-resources
+            .container
+                header.technical-resources-heading
+                    p.technical-resources-eyebrow(data-i18n='resources.eyebrow', data-en='Resources', data-zh='技术支持') Resources
+                    h1(data-i18n='resources.title', data-en='Technical Resources', data-zh='技术资料') Technical Resources
+                    p.technical-resources-intro(data-i18n='resources.intro', data-en='Find practical reference material for selecting and sourcing industrial sealing products.', data-zh='查找工业密封产品选型与采购所需的实用参考资料。') Find practical reference material for selecting and sourcing industrial sealing products.
+                .technical-resources-grid
+                    each card in resourceCards
+                        a.technical-resource-card(href=card.href)
+                            span.technical-resource-number= card.number
+                            h2(data-i18n='resources.' + card.key + '.title', data-en=card.titleEn, data-zh=card.titleZh)= card.titleEn
+                            p(data-i18n='resources.' + card.key + '.description', data-en=card.descriptionEn, data-zh=card.descriptionZh)= card.descriptionEn
+                            span.technical-resource-link
+                                span(data-i18n='resources.view', data-en='Explore', data-zh='查看内容') Explore
+                                span(aria-hidden='true') →
+        include includes/site-footer.pug

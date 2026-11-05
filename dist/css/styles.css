@@ -57,7 +57,7 @@
   --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
-  --bs-body-font-family: Roboto Slab, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+  --bs-body-font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
   --bs-body-font-size: 1rem;
   --bs-body-font-weight: 400;
   --bs-body-line-height: 1.5;
@@ -115,7 +115,7 @@ hr {
 h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
   margin-top: 0;
   margin-bottom: 0.5rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-weight: 700;
   line-height: 1.2;
 }
@@ -5542,7 +5542,7 @@ textarea.form-control-lg {
   display: block;
   padding: var(--bs-tooltip-arrow-height);
   margin: var(--bs-tooltip-margin);
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-style: normal;
   font-weight: 400;
   line-height: 1.5;
@@ -5652,7 +5652,7 @@ textarea.form-control-lg {
   z-index: var(--bs-popover-zindex);
   display: block;
   max-width: var(--bs-popover-max-width);
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-style: normal;
   font-weight: 400;
   line-height: 1.5;
@@ -10853,7 +10853,7 @@ p {
   font-size: 1rem;
   font-weight: 400;
   font-style: italic;
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   margin-bottom: 4rem;
 }
 
@@ -10864,7 +10864,7 @@ p {
 }
 .btn-xl {
   padding: 1.25rem 2.5rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 1.125rem;
   font-weight: 700;
 }
@@ -10887,13 +10887,13 @@ p {
 #mainNav .navbar-toggler {
   padding: 0.75rem;
   font-size: 0.75rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   text-transform: uppercase;
   font-weight: 700;
 }
 #mainNav .navbar-brand {
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-weight: 700;
   letter-spacing: 0.0625em;
   text-transform: uppercase;
@@ -10902,7 +10902,7 @@ p {
   height: 2.4rem;
 }
 #mainNav .navbar-nav .nav-item .nav-link {
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.95rem;
   color: #fff;
   letter-spacing: 0.0625em;
@@ -10924,7 +10924,7 @@ p {
   border-radius: 999px;
   min-width: 4.5rem;
   padding: 0.45rem 0.9rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.8rem;
   line-height: 1;
   white-space: nowrap;
@@ -10985,7 +10985,7 @@ p {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -11023,7 +11023,9 @@ p {
 
 .home-stats {
   padding: 0;
-  background-color: #0d2240;
+  border-top: 1px solid rgba(13, 34, 64, 0.08);
+  border-bottom: 1px solid rgba(13, 34, 64, 0.08);
+  background-color: #fff;
 }
 .home-stats .home-stats-grid {
   display: grid;
@@ -11032,7 +11034,7 @@ p {
 .home-stats .home-stat {
   padding: 2rem 1.5rem;
   text-align: center;
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  border-right: 1px solid rgba(13, 34, 64, 0.1);
 }
 .home-stats .home-stat:last-child {
   border-right: none;
@@ -11040,13 +11042,13 @@ p {
 .home-stats .home-stat strong {
   display: block;
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: clamp(1.8rem, 2.5vw, 2.8rem);
   line-height: 1;
   margin-bottom: 0.45rem;
 }
 .home-stats .home-stat span {
-  color: rgba(255, 255, 255, 0.65);
+  color: #6c757d;
   font-size: 0.88rem;
   line-height: 1.5;
 }
@@ -11062,7 +11064,7 @@ p {
 }
 .home-products .home-product-card {
   display: block;
-  padding: 2rem 1.5rem;
+  overflow: hidden;
   border: 1px solid rgba(13, 34, 64, 0.1);
   border-top: 3px solid rgba(13, 34, 64, 0.1);
   border-radius: 0.75rem;
@@ -11076,17 +11078,20 @@ p {
   border-top-color: #e05c1a;
   text-decoration: none;
 }
-.home-products .home-product-card .home-product-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 3.5rem;
-  height: 3.5rem;
-  margin-bottom: 1.25rem;
-  border-radius: 50%;
-  background: linear-gradient(135deg, rgba(224, 92, 26, 0.15), rgba(224, 92, 26, 0.06));
-  color: #ca5317;
-  font-size: 1.2rem;
+.home-products .home-product-card .home-product-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/10;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-color: #f8f9fa;
+}
+.home-products .home-product-card .home-product-image--orings {
+  -o-object-position: center top;
+     object-position: center top;
+}
+.home-products .home-product-card .home-product-content {
+  padding: 1.5rem;
 }
 .home-products .home-product-card h3, .home-products .home-product-card .h3 {
   margin-bottom: 0.5rem;
@@ -11180,10 +11185,10 @@ p {
   }
   .home-stats .home-stat {
     border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(13, 34, 64, 0.1);
   }
   .home-stats .home-stat:nth-child(2n) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(13, 34, 64, 0.1);
   }
   .home-stats .home-stat:nth-last-child(-n+2) {
     border-bottom: none;
@@ -11201,65 +11206,171 @@ p {
     min-width: 100%;
   }
 }
+body[data-page=home] #mainNav {
+  background-color: #0d2240;
+}
+
 header.masthead {
-  padding-top: 10.5rem;
-  padding-bottom: 6rem;
-  text-align: center;
-  color: #fff;
-  background-image: linear-gradient(rgba(13, 34, 64, 0.75), rgba(13, 34, 64, 0.75)), url("../assets/img/header-bg.jpg");
-  background-repeat: no-repeat;
-  background-attachment: scroll;
-  background-position: center center;
-  background-size: cover;
+  padding: 12rem 0 5.75rem;
+  color: #0d2240;
+  text-align: left;
+  background-color: #f8f9fb;
+}
+header.masthead .masthead-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  align-items: center;
+  gap: clamp(2.5rem, 4vw, 4.5rem);
+}
+header.masthead .masthead-copy,
+header.masthead .masthead-visual {
+  min-width: 0;
 }
 header.masthead .masthead-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.4rem 1.1rem;
-  margin-bottom: 1.5rem;
-  border-radius: 2rem;
-  border: 1px solid rgba(224, 92, 26, 0.45);
+  gap: 0.65rem;
+  margin-bottom: 1.4rem;
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-size: 0.78rem;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+header.masthead .masthead-eyebrow::before {
+  content: "";
+  width: 1.7rem;
+  height: 2px;
+  background-color: #e05c1a;
+}
 header.masthead .masthead-heading {
-  font-size: 3.25rem;
+  max-width: 14ch;
+  margin-bottom: 1.5rem;
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: clamp(2.8rem, 4.1vw, 4.15rem);
   font-weight: 700;
-  line-height: 1.15;
-  margin-bottom: 1.25rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  line-height: 1.11;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
 }
 header.masthead .masthead-tagline {
   max-width: 36rem;
-  margin: 0 auto 2.5rem;
-  color: rgba(255, 255, 255, 0.72);
-  font-size: 1.05rem;
-  line-height: 1.8;
+  margin-bottom: 2rem;
+  color: #495057;
+  font-size: 1.04rem;
+  line-height: 1.75;
 }
 header.masthead .masthead-actions {
   display: flex;
-  justify-content: center;
-  gap: 1rem;
+  align-items: center;
   flex-wrap: wrap;
+  gap: 0.85rem;
+}
+header.masthead .masthead-actions .btn-xl {
+  padding: 0.95rem 1.7rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+header.masthead .masthead-actions .btn-outline-dark {
+  border-width: 1px;
+  border-color: #0d2240;
+  color: #0d2240;
+}
+header.masthead .masthead-actions .btn-outline-dark:hover, header.masthead .masthead-actions .btn-outline-dark:focus-visible {
+  background-color: #0d2240;
+  color: #fff;
+}
+header.masthead .masthead-visual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+header.masthead .masthead-photo {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(13, 34, 64, 0.11);
+  border-radius: 0.9rem;
+  background-color: #fff;
+  box-shadow: 0 1.2rem 2.7rem rgba(13, 34, 64, 0.11);
+}
+header.masthead .masthead-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-color: #fff;
+}
+header.masthead .masthead-photo figcaption {
+  padding: 0.8rem 1rem;
+  border-top: 1px solid rgba(13, 34, 64, 0.08);
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+header.masthead .masthead-photo-main img {
+  -o-object-position: right center;
+     object-position: right center;
+}
+header.masthead .masthead-photo-secondary img {
+  -o-object-position: left top;
+     object-position: left top;
 }
 
-@media (min-width: 768px) {
+@media (max-width: 991.98px) {
   header.masthead {
-    padding-top: 17rem;
-    padding-bottom: 12.5rem;
+    padding: 9.5rem 0 5rem;
+  }
+  header.masthead .masthead-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
   }
   header.masthead .masthead-heading {
-    font-size: 4.5rem;
+    max-width: 18ch;
+  }
+  header.masthead .masthead-visual {
+    width: 100%;
+    max-width: 40rem;
+    margin: 0 auto;
   }
 }
 @media (max-width: 575.98px) {
+  header.masthead {
+    padding: 8.5rem 0 4rem;
+  }
+  header.masthead .masthead-grid {
+    gap: 2.5rem;
+  }
+  header.masthead .masthead-eyebrow {
+    margin-bottom: 1.15rem;
+    font-size: 0.67rem;
+  }
+  header.masthead .masthead-heading {
+    margin-bottom: 1.1rem;
+    font-size: clamp(2.25rem, 10vw, 3rem);
+  }
+  header.masthead .masthead-tagline {
+    margin-bottom: 1.7rem;
+    font-size: 0.98rem;
+  }
+  header.masthead .masthead-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
   header.masthead .masthead-actions .btn {
     width: 100%;
+  }
+  header.masthead .masthead-visual {
+    gap: 0.7rem;
+  }
+  header.masthead .masthead-photo figcaption {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.62rem;
   }
 }
 .subpage-hero {
@@ -11282,12 +11393,12 @@ header.masthead .masthead-actions {
   font-style: italic;
   line-height: 1.5rem;
   margin-bottom: 1rem;
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 .subpage-hero .subpage-hero-heading {
   font-size: 3rem;
   margin-bottom: 1rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 .subpage-hero .subpage-hero-copy {
   max-width: 42rem;
@@ -11323,7 +11434,7 @@ header.masthead .masthead-actions {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -11440,7 +11551,7 @@ header.masthead .masthead-actions {
   display: block;
   margin-bottom: 0.45rem;
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: clamp(2rem, 2.4vw, 3rem);
   line-height: 1;
 }
@@ -11743,7 +11854,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -11782,7 +11893,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
 .industry-products-label {
   margin-bottom: 0.55rem;
   color: #adb5bd;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -11861,7 +11972,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -11898,7 +12009,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
   background-color: rgba(255, 255, 255, 0.96);
   box-shadow: 0 1rem 2rem rgba(33, 37, 41, 0.05);
   color: #212529;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.95rem;
   letter-spacing: 0.04em;
   text-align: center;
@@ -11936,7 +12047,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
   top: 0;
   background-color: #0d2240;
   color: #fff;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12204,6 +12315,158 @@ html[lang=zh-CN] .materials-page .materials-th-wear-zh {
     font-size: 1.7rem;
   }
 }
+body.technical-resources-page #mainNav,
+body.resource-category-page #mainNav {
+  background-color: #0d2240;
+}
+
+.technical-resources {
+  min-height: 70vh;
+  padding: 12rem 0 6rem;
+  background-color: #f8f9fb;
+  color: #0d2240;
+}
+
+.technical-resources-heading {
+  max-width: 45rem;
+  margin-bottom: 3rem;
+}
+.technical-resources-heading h1, .technical-resources-heading .h1 {
+  margin: 0 0 1rem;
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.technical-resources-eyebrow {
+  margin-bottom: 0.8rem;
+  color: #e05c1a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.technical-resources-intro {
+  max-width: 42rem;
+  margin: 0;
+  color: #495463;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.technical-resources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.3rem;
+}
+
+.technical-resource-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 17.5rem;
+  padding: 1.7rem;
+  border: 1px solid rgba(13, 34, 64, 0.11);
+  border-radius: 0.6rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgba(13, 34, 64, 0.04);
+  color: #0d2240;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.technical-resource-card:hover, .technical-resource-card:focus-visible {
+  border-color: #e05c1a;
+  box-shadow: 0 0.8rem 2rem rgba(13, 34, 64, 0.09);
+  color: #0d2240;
+  transform: translateY(-3px);
+}
+.technical-resource-card h2, .technical-resource-card .h2 {
+  margin: 1.2rem 0 0.8rem;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.technical-resource-card p {
+  margin: 0 0 1.6rem;
+  color: #495463;
+  line-height: 1.6;
+}
+
+.technical-resource-number {
+  color: #e05c1a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.technical-resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  color: #e05c1a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.technical-resources-category {
+  min-height: 65vh;
+}
+
+.technical-resources-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.technical-resources-back:hover, .technical-resources-back:focus-visible {
+  color: #e05c1a;
+}
+
+.materials-resource-page .technical-resources-category {
+  min-height: 0;
+  padding-bottom: 2.5rem;
+}
+.materials-resource-page .technical-resources-heading {
+  margin-bottom: 0;
+}
+.materials-resource-page .materials-page {
+  padding-top: 0;
+}
+
+@media (max-width: 991.98px) {
+  .technical-resources {
+    padding-top: 9rem;
+  }
+  .technical-resources-grid {
+    grid-template-columns: 1fr;
+  }
+  .technical-resource-card {
+    min-height: 0;
+  }
+}
+@media (max-width: 575.98px) {
+  .technical-resources {
+    padding: 8.5rem 0 4.5rem;
+  }
+  .technical-resources-heading {
+    margin-bottom: 2rem;
+  }
+  .technical-resource-card {
+    padding: 1.4rem;
+  }
+}
 .product-center {
   background: linear-gradient(180deg, rgba(248, 249, 250, 0.9), white 22rem), linear-gradient(135deg, rgba(224, 92, 26, 0.07), transparent 48%);
 }
@@ -12329,7 +12592,7 @@ html[lang=en] .product-center .product-overview-text-en {
   border-radius: 999px;
   background-color: rgba(33, 37, 41, 0.06);
   color: #495057;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -12343,7 +12606,7 @@ html[lang=en] .product-center .product-overview-text-en {
 }
 .product-center .product-directory-link-title-zh {
   color: #212529;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.35;
@@ -12389,7 +12652,7 @@ html[lang=en] .product-center .product-overview-text-en {
 }
 .product-center .product-directory-link-count strong {
   color: #212529;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 1.35rem;
   line-height: 1;
 }
@@ -12441,7 +12704,7 @@ html[lang=en] .product-center .product-overview-text-en {
   border-radius: 999px;
   background-color: rgba(224, 92, 26, 0.14);
   color: #a14213;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -12463,7 +12726,7 @@ html[lang=en] .product-center .product-overview-text-en {
   border-radius: 999px;
   background-color: rgba(224, 92, 26, 0.14);
   color: #a14213;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -12477,7 +12740,7 @@ html[lang=en] .product-center .product-overview-text-en {
 }
 .product-center .product-category-panel-title-en {
   color: #6c757d;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.95rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -12512,7 +12775,7 @@ html[lang=en] .product-center .product-overview-text-en {
 .product-center .product-category-summary-value {
   margin-bottom: 0;
   color: #212529;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 2rem;
   line-height: 1;
 }
@@ -12626,7 +12889,7 @@ html[lang=en] .product-center .product-overview-text-en {
 }
 .product-center .product-card-action {
   color: #212529;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -12704,7 +12967,7 @@ html[lang=zh-CN] .product-center .product-card-title-zh {
   border-radius: 999px;
   background-color: rgba(224, 92, 26, 0.12);
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   letter-spacing: 0.08em;
   text-decoration: none;
   text-transform: uppercase;
@@ -12886,7 +13149,7 @@ html[lang=zh-CN] .product-center .product-card-title-zh {
   border: 0;
   background: transparent;
   color: #e05c1a;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.95rem;
   font-weight: 700;
   letter-spacing: 0.01em;
@@ -13042,6 +13305,399 @@ body.product-pdf-modal-open {
     padding: 0.85rem 0.9rem;
   }
 }
+body.product-procurement-page #mainNav {
+  background-color: #0d2240;
+}
+
+.product-procurement {
+  padding: 12rem 0 5rem;
+  background: linear-gradient(180deg, #f8f9fb 0, #fff 36rem);
+  color: #0d2240;
+}
+.product-procurement .product-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 2rem;
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.product-procurement .product-back-link:hover, .product-procurement .product-back-link:focus-visible {
+  color: #e05c1a;
+}
+.product-procurement .product-back-icon {
+  color: #e05c1a;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.product-procurement .product-procurement-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-bottom: 4.5rem;
+}
+.product-procurement .product-procurement-gallery,
+.product-procurement .product-procurement-intro {
+  min-width: 0;
+}
+.product-procurement .product-procurement-gallery {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(13, 34, 64, 0.1);
+  border-radius: 0.8rem;
+  background-color: #fff;
+  box-shadow: 0 0.8rem 2rem rgba(13, 34, 64, 0.08);
+}
+.product-procurement .product-procurement-gallery-track {
+  display: flex;
+  transition: transform 0.35s ease;
+}
+.product-procurement .product-procurement-gallery-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+}
+.product-procurement .product-procurement-gallery-slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-color: #fff;
+}
+.product-procurement .product-procurement-gallery-slide-contain img {
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.product-procurement .product-procurement-gallery-control {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  border: 1px solid rgba(13, 34, 64, 0.14);
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #0d2240;
+  box-shadow: 0 0.3rem 0.9rem rgba(13, 34, 64, 0.12);
+  transform: translateY(-50%);
+}
+.product-procurement .product-procurement-gallery-control:hover, .product-procurement .product-procurement-gallery-control:focus-visible {
+  background-color: #0d2240;
+  color: #fff;
+}
+.product-procurement .product-procurement-gallery-control svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+.product-procurement .product-procurement-gallery-control svg path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+.product-procurement .product-procurement-gallery-control-prev {
+  left: 0.85rem;
+}
+.product-procurement .product-procurement-gallery-control-next {
+  right: 0.85rem;
+}
+.product-procurement .product-procurement-eyebrow {
+  margin-bottom: 0.8rem;
+  color: #e05c1a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.product-procurement .product-procurement-intro h1, .product-procurement .product-procurement-intro .h1 {
+  margin-bottom: 1.25rem;
+  color: #0d2240;
+  font-size: clamp(2.6rem, 4vw, 4rem);
+  line-height: 1.12;
+}
+.product-procurement .product-procurement-lead {
+  max-width: 36rem;
+  margin-bottom: 1.8rem;
+  color: #495057;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+.product-procurement .product-procurement-hero-actions,
+.product-procurement .product-procurement-document-actions,
+.product-procurement .product-procurement-quote-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+}
+.product-procurement .product-procurement-inline-link {
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration-color: rgba(13, 34, 64, 0.35);
+  text-underline-offset: 0.25em;
+}
+.product-procurement .product-procurement-inline-link:hover, .product-procurement .product-procurement-inline-link:focus-visible {
+  color: #e05c1a;
+}
+.product-procurement .product-procurement-section {
+  padding: 3.5rem 0;
+  border-top: 1px solid rgba(13, 34, 64, 0.1);
+  scroll-margin-top: 8rem;
+}
+.product-procurement .product-procurement-section-heading {
+  max-width: 47rem;
+  margin-bottom: 2rem;
+}
+.product-procurement .product-procurement-section-heading h2, .product-procurement .product-procurement-section-heading .h2 {
+  margin-bottom: 0.8rem;
+  color: #0d2240;
+  font-size: clamp(1.8rem, 2.7vw, 2.5rem);
+}
+.product-procurement .product-procurement-section-heading > p:last-child {
+  margin-bottom: 0;
+  color: #495057;
+  line-height: 1.7;
+}
+.product-procurement.product-procurement-streamlined .product-procurement-hero {
+  padding-bottom: 2.5rem;
+}
+.product-procurement.product-procurement-streamlined #technical-specifications {
+  padding-top: 2.5rem;
+}
+.product-procurement .product-procurement-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.product-procurement .product-procurement-feature {
+  padding: 1.5rem;
+  border: 1px solid rgba(13, 34, 64, 0.1);
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+.product-procurement .product-procurement-feature h3, .product-procurement .product-procurement-feature .h3 {
+  margin-bottom: 0.65rem;
+  color: #0d2240;
+  font-size: 1rem;
+}
+.product-procurement .product-procurement-feature p {
+  margin-bottom: 0;
+  color: #495057;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+.product-procurement .product-procurement-table-wrap {
+  overflow: hidden;
+  border: 1px solid rgba(13, 34, 64, 0.12);
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+.product-procurement .product-procurement-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.product-procurement .product-procurement-spec-table tr + tr {
+  border-top: 1px solid rgba(13, 34, 64, 0.09);
+}
+.product-procurement .product-procurement-spec-table th,
+.product-procurement .product-procurement-spec-table td {
+  padding: 1rem 1.25rem;
+  vertical-align: top;
+  line-height: 1.55;
+}
+.product-procurement .product-procurement-spec-table th {
+  width: 31%;
+  color: #0d2240;
+  background-color: rgba(13, 34, 64, 0.035);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.product-procurement .product-procurement-spec-table td {
+  color: #495057;
+  font-size: 0.94rem;
+}
+.product-procurement .product-procurement-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 0 0 3.5rem;
+}
+.product-procurement .product-procurement-info-card {
+  padding: 1.8rem;
+  border: 1px solid rgba(13, 34, 64, 0.1);
+  border-radius: 0.75rem;
+  background-color: #f8f9fb;
+}
+.product-procurement .product-procurement-info-card h2, .product-procurement .product-procurement-info-card .h2 {
+  margin-bottom: 1rem;
+  color: #0d2240;
+  font-size: 1.45rem;
+}
+.product-procurement .product-procurement-info-card > p:last-child {
+  margin-bottom: 0;
+}
+.product-procurement .product-procurement-info-card > p:not(.product-procurement-eyebrow) {
+  color: #495057;
+  line-height: 1.7;
+}
+.product-procurement .product-procurement-documents {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 3.5rem;
+  border: 1px solid rgba(13, 34, 64, 0.1);
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+.product-procurement .product-procurement-documents h2, .product-procurement .product-procurement-documents .h2 {
+  margin-bottom: 0.55rem;
+  color: #0d2240;
+  font-size: 1.5rem;
+}
+.product-procurement .product-procurement-documents .product-procurement-documents-copy > p:last-child {
+  max-width: 39rem;
+  margin-bottom: 0;
+  color: #495057;
+  line-height: 1.65;
+}
+.product-procurement .product-procurement-documents .btn-outline-dark {
+  border-color: #0d2240;
+  color: #0d2240;
+}
+.product-procurement .product-procurement-documents .btn-outline-dark:disabled {
+  opacity: 1;
+  border-color: #0d2240;
+  background-color: #fff;
+  color: #0d2240;
+}
+.product-procurement .product-procurement-documents .btn-outline-dark:hover, .product-procurement .product-procurement-documents .btn-outline-dark:focus-visible {
+  background-color: #0d2240;
+  color: #fff;
+}
+.product-procurement .product-procurement-document-actions {
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.product-procurement .product-procurement-quote {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.4rem;
+  border-radius: 0.85rem;
+  background-color: #0d2240;
+  color: #fff;
+}
+.product-procurement .product-procurement-quote h2, .product-procurement .product-procurement-quote .h2 {
+  color: #fff;
+  font-size: 1.8rem;
+}
+.product-procurement .product-procurement-quote .product-procurement-quote-copy > p:last-child {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.65;
+}
+.product-procurement .product-procurement-quote-actions {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+@media (max-width: 991.98px) {
+  .product-procurement .product-procurement-hero {
+    grid-template-columns: 1fr;
+  }
+  .product-procurement .product-procurement-intro {
+    order: -1;
+  }
+  .product-procurement .product-procurement-gallery {
+    max-width: 42rem;
+  }
+  .product-procurement .product-procurement-documents,
+  .product-procurement .product-procurement-quote {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .product-procurement .product-procurement-document-actions,
+  .product-procurement .product-procurement-quote-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+@media (max-width: 767.98px) {
+  .product-procurement {
+    padding: 8.5rem 0 3.5rem;
+  }
+  .product-procurement .product-procurement-hero {
+    gap: 2rem;
+    padding-bottom: 3rem;
+  }
+  .product-procurement.product-procurement-streamlined .product-procurement-hero {
+    padding-bottom: 1.8rem;
+  }
+  .product-procurement.product-procurement-streamlined #technical-specifications {
+    padding-top: 1.8rem;
+  }
+  .product-procurement .product-procurement-feature-grid,
+  .product-procurement .product-procurement-info-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-procurement .product-procurement-section {
+    padding: 2.7rem 0;
+  }
+  .product-procurement .product-procurement-info-grid,
+  .product-procurement .product-procurement-documents {
+    margin-bottom: 2.7rem;
+  }
+  .product-procurement .product-procurement-documents,
+  .product-procurement .product-procurement-quote {
+    padding: 1.5rem;
+  }
+}
+@media (max-width: 575.98px) {
+  .product-procurement .product-procurement-hero-actions,
+  .product-procurement .product-procurement-document-actions,
+  .product-procurement .product-procurement-quote-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .product-procurement .product-procurement-hero-actions .btn,
+  .product-procurement .product-procurement-quote-actions .btn {
+    width: 100%;
+  }
+  .product-procurement .product-procurement-spec-table th,
+  .product-procurement .product-procurement-spec-table td {
+    padding: 0.85rem;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+  }
+  .product-procurement .product-procurement-spec-table th {
+    width: 38%;
+  }
+}
+@media (min-width: 1200px) {
+  .product-procurement .product-procurement-quote-copy > p:last-child {
+    white-space: nowrap;
+  }
+}
 #portfolio .portfolio-item {
   max-width: 26rem;
   margin-left: auto;
@@ -13087,13 +13743,13 @@ body.product-pdf-modal-open {
 }
 #portfolio .portfolio-item .portfolio-caption .portfolio-caption-heading {
   font-size: 1.5rem;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-weight: 700;
   margin-bottom: 0;
 }
 #portfolio .portfolio-item .portfolio-caption .portfolio-caption-subheading {
   font-style: italic;
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 .portfolio-modal .modal-dialog {
@@ -13112,7 +13768,7 @@ body.product-pdf-modal-open {
 .portfolio-modal .modal-content p.item-intro {
   font-style: italic;
   margin-bottom: 2rem;
-  font-family: "Roboto Slab", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 .portfolio-modal .modal-content p {
   margin-bottom: 2rem;
@@ -13351,6 +14007,15 @@ section#contact .container {
   text-align: center;
 }
 
+.contact-info-col .contact-company-name {
+  max-width: 45rem;
+  margin: 0 auto 2rem;
+  color: #0d2240;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  line-height: 1.4;
+}
+
 .contact-kicker {
   display: inline-flex;
   align-items: center;
@@ -13360,7 +14025,7 @@ section#contact .container {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -13430,7 +14095,7 @@ section#contact .container {
   display: block;
   margin-bottom: 0.2rem;
   color: #adb5bd;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -13472,7 +14137,7 @@ section#contact .container {
   border-radius: 2rem;
   background-color: rgba(224, 92, 26, 0.1);
   color: #b34a15;
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -13554,7 +14219,7 @@ section#contact .container {
   padding: 3.5rem 0 1.25rem;
   background-color: #0d2240;
   color: rgba(255, 255, 255, 0.76);
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   font-size: 0.9rem;
 }
 .footer a {
@@ -13575,11 +14240,20 @@ section#contact .container {
 
 .footer-brand-name {
   display: inline-block;
-  margin-bottom: 1rem;
+  margin-bottom: 0.6rem;
   color: #fff !important;
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: 0.04em;
+}
+
+.footer-company-name {
+  max-width: 20rem;
+  margin: 0 0 0.75rem;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
 }
 
 .footer-brand-copy {

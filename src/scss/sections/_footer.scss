@@ -30,11 +30,20 @@
 
 .footer-brand-name {
     display: inline-block;
-    margin-bottom: 1rem;
+    margin-bottom: 0.6rem;
     color: $white !important;
     font-size: 1.5rem;
     font-weight: $font-weight-bold;
     letter-spacing: 0.04em;
+}
+
+.footer-company-name {
+    max-width: 20rem;
+    margin: 0 0 0.75rem;
+    color: $white;
+    font-size: 0.9rem;
+    font-weight: $font-weight-bold;
+    line-height: 1.5;
 }
 
 .footer-brand-copy {

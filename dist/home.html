@@ -22,9 +22,8 @@
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Heading font-->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
     </head>
@@ -41,7 +40,7 @@
                         <li class="nav-item"><a class="nav-link active" href="home.html" data-i18n="nav.home" data-en="Home" data-zh="首页">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about" data-en="About" data-zh="关于我们">About</a></li>
                         <li class="nav-item"><a class="nav-link" href="products.html" data-i18n="nav.products" data-en="Products" data-zh="产品中心">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="materials.html" data-i18n="nav.materials" data-en="Materials" data-zh="材料与特性">Materials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="technical-resources.html" data-i18n="nav.technicalResources" data-en="Technical Resources" data-zh="技术资料">Technical Resources</a></li>
                         <li class="nav-item"><a class="nav-link" href="industries.html" data-i18n="nav.industries" data-en="Industries" data-zh="应用行业">Industries</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact" data-en="Contact" data-zh="联系我们">Contact</a></li>
                         <li class="nav-item nav-language-item"><button class="nav-language-toggle" id="languageToggle" type="button" data-label-en="中文" data-label-zh="EN" aria-label="Switch language">中文</button></li>
@@ -51,12 +50,26 @@
         </nav>
         <header class="masthead">
             <div class="container">
-                <p class="masthead-eyebrow" data-i18n="home.hero.eyebrow" data-en="Professional Industrial Sealing Supplier" data-zh="专业工业密封件供应商">Professional Industrial Sealing Supplier</p>
-                <h1 class="masthead-heading text-uppercase" data-i18n="home.hero.title" data-en="Sealing Solutions Built for Real Conditions" data-zh="为真实工况打造的密封解决方案">Sealing Solutions Built for Real Conditions</h1>
-                <p class="masthead-tagline" data-i18n="home.hero.tagline" data-en="20+ years · 3,000+ products · Global supply capability" data-zh="20余年经验 · 3,000余种产品 · 全球供货能力">20+ years · 3,000+ products · Global supply capability</p>
-                <div class="masthead-actions">
-                    <a class="btn btn-primary btn-xl text-uppercase" href="products.html" data-i18n="home.hero.cta1" data-en="Explore Products" data-zh="查看产品">Explore Products</a>
-                    <a class="btn btn-outline-light btn-xl text-uppercase" href="contact.html" data-i18n="home.hero.cta2" data-en="Contact Us" data-zh="联系我们">Contact Us</a>
+                <div class="masthead-grid">
+                    <div class="masthead-copy">
+                        <p class="masthead-eyebrow" data-i18n="home.hero.eyebrow" data-en="INDUSTRIAL SEALING SUPPLIER" data-zh="工业密封件供应商">INDUSTRIAL SEALING SUPPLIER</p>
+                        <h1 class="masthead-heading" data-i18n="home.hero.title" data-en="Industrial Sealing Products for Diverse Applications" data-zh="专业工业密封产品供应与配套">Industrial Sealing Products for Diverse Applications</h1>
+                        <p class="masthead-tagline" data-i18n="home.hero.tagline" data-en="Shenzhen CHX Industrial &amp; Trading Co., Ltd. supplies O-rings, hydraulic seals, pneumatic seals, oil seals and specialized sealing components. We help businesses source suitable products by specification, material or equipment model." data-zh="深圳市创鸿信工贸有限公司提供 O 型圈、液压密封件、气动密封件、油封及各类特种密封产品，并可根据客户提供的规格尺寸、材料要求或设备型号，协助进行产品匹配与采购配套。">Shenzhen CHX Industrial & Trading Co., Ltd. supplies O-rings, hydraulic seals, pneumatic seals, oil seals and specialized sealing components. We help businesses source suitable products by specification, material or equipment model.</p>
+                        <div class="masthead-actions">
+                            <a class="btn btn-primary btn-xl" href="products.html" data-i18n="home.hero.cta1" data-en="Explore Products" data-zh="查看产品">Explore Products</a>
+                            <a class="btn btn-outline-dark btn-xl" href="contact.html" data-i18n="home.hero.cta2" data-en="Request a Quote" data-zh="获取报价">Request a Quote</a>
+                        </div>
+                    </div>
+                    <div class="masthead-visual">
+                        <figure class="masthead-photo masthead-photo-main">
+                            <img src="products/液压油封/液压油封_1.png" alt="Blue hydraulic seals" loading="eager" fetchpriority="high" decoding="async" />
+                            <figcaption data-i18n="home.hero.image.hydraulic" data-en="Hydraulic Seals" data-zh="液压密封件">Hydraulic Seals</figcaption>
+                        </figure>
+                        <figure class="masthead-photo masthead-photo-secondary">
+                            <img src="products/O-Rings/O-Rings_1.jpg" alt="Red and white O-rings" loading="eager" decoding="async" />
+                            <figcaption data-i18n="home.hero.image.orings" data-en="O-Rings" data-zh="O 型圈">O-Rings</figcaption>
+                        </figure>
+                    </div>
                 </div>
             </div>
         </header>
@@ -91,34 +104,46 @@
                 </div>
                 <div class="home-products-grid">
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item1.title" data-en="Hydraulic Seals" data-zh="液压密封件">Hydraulic Seals</h3>
-                        <p data-i18n="products.item1.desc" data-en="Piston, rod, and wiper seals for hydraulic cylinders and systems." data-zh="适用于液压缸及系统的活塞、活杆与防尘密封件。">Piston, rod, and wiper seals for hydraulic cylinders and systems.</p>
+                        <img class="home-product-image" src="products/液压油封/液压油封_2.png" alt="Blue hydraulic seals" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item1.title" data-en="Hydraulic Seals" data-zh="液压密封件">Hydraulic Seals</h3>
+                            <p data-i18n="products.item1.desc" data-en="Piston, rod, and wiper seals for hydraulic cylinders and systems." data-zh="适用于液压缸及系统的活塞、活杆与防尘密封件。">Piston, rod, and wiper seals for hydraulic cylinders and systems.</p>
+                        </div>
                     </a>
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item2.title" data-en="Pneumatic Seals" data-zh="气动密封件">Pneumatic Seals</h3>
-                        <p data-i18n="products.item2.desc" data-en="Compact, low-friction seals designed for pneumatic cylinders and valves." data-zh="适用于气动缸体与阀门的低摩擦紧凑型密封件。">Compact, low-friction seals designed for pneumatic cylinders and valves.</p>
+                        <img class="home-product-image" src="products/EM/EM_1.jpg" alt="Assorted pneumatic seals" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item2.title" data-en="Pneumatic Seals" data-zh="气动密封件">Pneumatic Seals</h3>
+                            <p data-i18n="products.item2.desc" data-en="Compact, low-friction seals designed for pneumatic cylinders and valves." data-zh="适用于气动缸体与阀门的低摩擦紧凑型密封件。">Compact, low-friction seals designed for pneumatic cylinders and valves.</p>
+                        </div>
                     </a>
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-oil-can" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item3.title" data-en="Oil Seals" data-zh="骨架油封">Oil Seals</h3>
-                        <p data-i18n="products.item3.desc" data-en="Metal-cased lip seals for shaft sealing in rotating equipment." data-zh="金属骨架唇形密封件，适用于旋转设备轴端密封。">Metal-cased lip seals for shaft sealing in rotating equipment.</p>
+                        <img class="home-product-image" src="products/骨架油封/骨架油封_1.jpg" alt="Assorted oil seals" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item3.title" data-en="Oil Seals" data-zh="骨架油封">Oil Seals</h3>
+                            <p data-i18n="products.item3.desc" data-en="Metal-cased lip seals for shaft sealing in rotating equipment." data-zh="金属骨架唇形密封件，适用于旋转设备轴端密封。">Metal-cased lip seals for shaft sealing in rotating equipment.</p>
+                        </div>
                     </a>
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-circle-notch" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item4.title" data-en="O-Rings &amp; X-Rings" data-zh="O型圈与星型圈">O-Rings & X-Rings</h3>
-                        <p data-i18n="products.item4.desc" data-en="Standard and custom O-rings, X-rings in a full range of materials." data-zh="多材料标准与定制O型圈、星型圈，规格齐全。">Standard and custom O-rings, X-rings in a full range of materials.</p>
+                        <img class="home-product-image home-product-image--orings" src="products/O-Rings/O-Rings_3.jpg" alt="O-rings in several sizes and materials" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item4.title" data-en="O-Rings &amp; X-Rings" data-zh="O型圈与星型圈">O-Rings & X-Rings</h3>
+                            <p data-i18n="products.item4.desc" data-en="Standard and custom O-rings, X-rings in a full range of materials." data-zh="多材料标准与定制O型圈、星型圈，规格齐全。">Standard and custom O-rings, X-rings in a full range of materials.</p>
+                        </div>
                     </a>
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item5.title" data-en="High-Pressure Seals" data-zh="高压密封件">High-Pressure Seals</h3>
-                        <p data-i18n="products.item5.desc" data-en="Glyd rings, step seals, and buffer seals for high-pressure conditions." data-zh="格莱圈、斯特封及缓冲密封件，适用于高压工况。">Glyd rings, step seals, and buffer seals for high-pressure conditions.</p>
+                        <img class="home-product-image" src="products/格莱圈/格莱圈_1.JPG" alt="Glyd rings for high-pressure sealing" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item5.title" data-en="High-Pressure Seals" data-zh="高压密封件">High-Pressure Seals</h3>
+                            <p data-i18n="products.item5.desc" data-en="Glyd rings, step seals, and buffer seals for high-pressure conditions." data-zh="格莱圈、斯特封及缓冲密封件，适用于高压工况。">Glyd rings, step seals, and buffer seals for high-pressure conditions.</p>
+                        </div>
                     </a>
                     <a class="home-product-card" href="products.html">
-                        <div class="home-product-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
-                        <h3 data-i18n="products.item6.title" data-en="Engineered Solutions" data-zh="定制工程密封">Engineered Solutions</h3>
-                        <p data-i18n="products.item6.desc" data-en="Custom-designed sealing solutions tailored to specific operating conditions." data-zh="针对特殊工况的定制化密封设计与解决方案。">Custom-designed sealing solutions tailored to specific operating conditions.</p>
+                        <img class="home-product-image" src="products/PDU/PDU_1.jpg" alt="Specialized industrial sealing products" loading="lazy" decoding="async" />
+                        <div class="home-product-content">
+                            <h3 data-i18n="products.item6.title" data-en="Engineered Solutions" data-zh="定制工程密封">Engineered Solutions</h3>
+                            <p data-i18n="products.item6.desc" data-en="Custom-designed sealing solutions tailored to specific operating conditions." data-zh="针对特殊工况的定制化密封设计与解决方案。">Custom-designed sealing solutions tailored to specific operating conditions.</p>
+                        </div>
                     </a>
                 </div>
             </div>
@@ -126,20 +151,20 @@
         <section class="home-strengths">
             <div class="container">
                 <div class="home-section-header">
-                    <p class="home-section-label" data-i18n="strengths.kicker" data-en="Why CHX" data-zh="为什么选择我们">Why CHX</p>
-                    <h2 class="home-section-title" data-i18n="strengths.title" data-en="What Sets Us Apart" data-zh="我们的核心竞争力">What Sets Us Apart</h2>
+                    <p class="home-section-label" data-i18n="strengths.kicker" data-en="Why CHX" data-zh="为什么选择创鸿信">Why CHX</p>
+                    <h2 class="home-section-title" data-i18n="strengths.title" data-en="Our Strengths" data-zh="核心优势">Our Strengths</h2>
                     <p class="home-section-sub" data-i18n="strengths.sub" data-en="Built on two decades of industry experience, supply chain depth, and a commitment to practical solutions." data-zh="二十年行业积累、完善的供应链体系与以实际工况为导向的解决方案能力。">Built on two decades of industry experience, supply chain depth, and a commitment to practical solutions.</p>
                 </div>
                 <div class="home-strengths-grid">
                     <div class="home-strength-item">
                         <div class="home-strength-icon"><i class="fa-solid fa-link" aria-hidden="true"></i></div>
-                        <h3 data-i18n="strengths.item1.title" data-en="Integrated Supply Chain" data-zh="供应链一体化">Integrated Supply Chain</h3>
-                        <p data-i18n="strengths.item1.text" data-en="From raw materials to technical support — every stage coordinated for consistent quality and on-time delivery." data-zh="从原材料到技术支持，全流程统一管理，确保质量稳定与按时交付。">From raw materials to technical support — every stage coordinated for consistent quality and on-time delivery.</p>
+                        <h3 data-i18n="strengths.item1.title" data-en="Supplier Network" data-zh="供应商协作网络">Supplier Network</h3>
+                        <p data-i18n="strengths.item1.text" data-en="We coordinate product sourcing with supplier partners and help customers match specifications, materials and delivery needs." data-zh="依托供应商合作网络协调产品采购，协助客户匹配规格、材料与交付需求。">We coordinate product sourcing with supplier partners and help customers match specifications, materials and delivery needs.</p>
                     </div>
                     <div class="home-strength-item">
                         <div class="home-strength-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
-                        <h3 data-i18n="strengths.item2.title" data-en="Quality You Can Verify" data-zh="可验证的品质保障">Quality You Can Verify</h3>
-                        <p data-i18n="strengths.item2.text" data-en="Strict process controls at every production stage, backed by documented quality management systems." data-zh="每个生产环节严格管控，以完善的质量管理体系为支撑。">Strict process controls at every production stage, backed by documented quality management systems.</p>
+                        <h3 data-i18n="strengths.item2.title" data-en="Specification &amp; Quality Review" data-zh="规格与品质核对">Specification & Quality Review</h3>
+                        <p data-i18n="strengths.item2.text" data-en="We help confirm product specifications and review available supplier quality documentation when needed." data-zh="协助核对产品规格，并在需要时查看供应商提供的品质资料。">We help confirm product specifications and review available supplier quality documentation when needed.</p>
                     </div>
                     <div class="home-strength-item">
                         <div class="home-strength-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
@@ -259,6 +284,7 @@
                 <div class="footer-main">
                     <div class="footer-brand">
                         <a class="footer-brand-name" href="home.html" data-i18n="footer.brand" data-en="CHX" data-zh="创鸿信">CHX</a>
+                        <p class="footer-company-name" data-i18n="footer.companyName" data-en="Shenzhen CHX Industrial &amp; Trading Co., Ltd." data-zh="深圳市创鸿信工贸有限公司">Shenzhen CHX Industrial & Trading Co., Ltd.</p>
                         <p class="footer-brand-copy" data-i18n="footer.brand.copy" data-en="Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications." data-zh="为液压、气动及工业应用提供密封产品与实用解决方案。">Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications.</p>
                     </div>
                     <div class="footer-links">

@@ -1,73 +1,199 @@
 //
-// Masthead section styling
+// Homepage hero
 //
 
+// Keep the homepage navigation legible against the light hero.
+body[data-page='home'] #mainNav {
+    background-color: $navy;
+}
+
 header.masthead {
-    padding-top: 6rem + 4.5rem;
-    padding-bottom: 6rem;
-    text-align: center;
-    color: $white;
-    background-image:
-        linear-gradient(rgba($navy, 0.75), rgba($navy, 0.75)),
-        url("../assets/img/header-bg.jpg");
-    background-repeat: no-repeat;
-    background-attachment: scroll;
-    background-position: center center;
-    background-size: cover;
+    padding: 12rem 0 5.75rem;
+    color: $navy;
+    text-align: left;
+    background-color: #f8f9fb;
+
+    .masthead-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+        align-items: center;
+        gap: clamp(2.5rem, 4vw, 4.5rem);
+    }
+
+    .masthead-copy,
+    .masthead-visual {
+        min-width: 0;
+    }
 
     .masthead-eyebrow {
         display: inline-flex;
         align-items: center;
-        gap: 0.5rem;
-        padding: 0.4rem 1.1rem;
-        margin-bottom: 1.5rem;
-        border-radius: 2rem;
-        border: 1px solid rgba($primary, 0.45);
+        gap: 0.65rem;
+        margin-bottom: 1.4rem;
         color: $primary;
         font-family: $headings-font-family;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-weight: $font-weight-bold;
-        letter-spacing: 0.12em;
+        letter-spacing: 0.14em;
         text-transform: uppercase;
+
+        &::before {
+            content: "";
+            width: 1.7rem;
+            height: 2px;
+            background-color: $primary;
+        }
     }
 
     .masthead-heading {
-        font-size: 3.25rem;
-        font-weight: 700;
-        line-height: 1.15;
-        margin-bottom: 1.25rem;
+        max-width: 14ch;
+        margin-bottom: 1.5rem;
+        color: $navy;
         font-family: $headings-font-family;
+        font-size: clamp(2.8rem, 4.1vw, 4.15rem);
+        font-weight: $font-weight-bold;
+        line-height: 1.11;
+        letter-spacing: -0.035em;
+        text-wrap: balance;
     }
 
     .masthead-tagline {
         max-width: 36rem;
-        margin: 0 auto 2.5rem;
-        color: rgba($white, 0.72);
-        font-size: 1.05rem;
-        line-height: 1.8;
+        margin-bottom: 2rem;
+        color: $gray-700;
+        font-size: 1.04rem;
+        line-height: 1.75;
     }
 
     .masthead-actions {
         display: flex;
-        justify-content: center;
-        gap: 1rem;
+        align-items: center;
         flex-wrap: wrap;
+        gap: 0.85rem;
+
+        .btn-xl {
+            padding: 0.95rem 1.7rem;
+            font-size: 0.96rem;
+            font-weight: $font-weight-bold;
+        }
+
+        .btn-outline-dark {
+            border-width: 1px;
+            border-color: $navy;
+            color: $navy;
+
+            &:hover,
+            &:focus-visible {
+                background-color: $navy;
+                color: $white;
+            }
+        }
+    }
+
+    .masthead-visual {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .masthead-photo {
+        overflow: hidden;
+        margin: 0;
+        border: 1px solid rgba($navy, 0.11);
+        border-radius: 0.9rem;
+        background-color: $white;
+        box-shadow: 0 1.2rem 2.7rem rgba($navy, 0.11);
+
+        img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            background-color: $white;
+        }
+
+        figcaption {
+            padding: 0.8rem 1rem;
+            border-top: 1px solid rgba($navy, 0.08);
+            color: $navy;
+            font-family: $headings-font-family;
+            font-size: 0.72rem;
+            font-weight: $font-weight-bold;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+    }
+
+    .masthead-photo-main img {
+        object-position: right center;
+    }
+
+    .masthead-photo-secondary img {
+        object-position: left top;
     }
 }
 
-@include media-breakpoint-up(md) {
+@include media-breakpoint-down(lg) {
     header.masthead {
-        padding-top: 12.5rem + 4.5rem;
-        padding-bottom: 12.5rem;
+        padding: 9.5rem 0 5rem;
+
+        .masthead-grid {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
 
         .masthead-heading {
-            font-size: 4.5rem;
+            max-width: 18ch;
+        }
+
+        .masthead-visual {
+            width: 100%;
+            max-width: 40rem;
+            margin: 0 auto;
         }
     }
 }
 
 @include media-breakpoint-down(sm) {
-    header.masthead .masthead-actions .btn {
-        width: 100%;
+    header.masthead {
+        padding: 8.5rem 0 4rem;
+
+        .masthead-grid {
+            gap: 2.5rem;
+        }
+
+        .masthead-eyebrow {
+            margin-bottom: 1.15rem;
+            font-size: 0.67rem;
+        }
+
+        .masthead-heading {
+            margin-bottom: 1.1rem;
+            font-size: clamp(2.25rem, 10vw, 3rem);
+        }
+
+        .masthead-tagline {
+            margin-bottom: 1.7rem;
+            font-size: 0.98rem;
+        }
+
+        .masthead-actions {
+            align-items: stretch;
+            flex-direction: column;
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        .masthead-visual {
+            gap: 0.7rem;
+        }
+
+        .masthead-photo figcaption {
+            padding: 0.65rem 0.75rem;
+            font-size: 0.62rem;
+        }
+
     }
 }

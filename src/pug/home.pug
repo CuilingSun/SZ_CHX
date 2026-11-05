@@ -13,12 +13,21 @@ html(lang='en')
 
         header.masthead
             .container
-                p.masthead-eyebrow(data-i18n='home.hero.eyebrow', data-en='Professional Industrial Sealing Supplier', data-zh='专业工业密封件供应商') Professional Industrial Sealing Supplier
-                h1.masthead-heading.text-uppercase(data-i18n='home.hero.title', data-en='Sealing Solutions Built for Real Conditions', data-zh='为真实工况打造的密封解决方案') Sealing Solutions Built for Real Conditions
-                p.masthead-tagline(data-i18n='home.hero.tagline', data-en='20+ years · 3,000+ products · Global supply capability', data-zh='20余年经验 · 3,000余种产品 · 全球供货能力') 20+ years · 3,000+ products · Global supply capability
-                .masthead-actions
-                    a.btn.btn-primary.btn-xl.text-uppercase(href='products.html', data-i18n='home.hero.cta1', data-en='Explore Products', data-zh='查看产品') Explore Products
-                    a.btn.btn-outline-light.btn-xl.text-uppercase(href='contact.html', data-i18n='home.hero.cta2', data-en='Contact Us', data-zh='联系我们') Contact Us
+                .masthead-grid
+                    .masthead-copy
+                        p.masthead-eyebrow(data-i18n='home.hero.eyebrow', data-en='INDUSTRIAL SEALING SUPPLIER', data-zh='工业密封件供应商') INDUSTRIAL SEALING SUPPLIER
+                        h1.masthead-heading(data-i18n='home.hero.title', data-en='Industrial Sealing Products for Diverse Applications', data-zh='专业工业密封产品供应与配套') Industrial Sealing Products for Diverse Applications
+                        p.masthead-tagline(data-i18n='home.hero.tagline', data-en='Shenzhen CHX Industrial & Trading Co., Ltd. supplies O-rings, hydraulic seals, pneumatic seals, oil seals and specialized sealing components. We help businesses source suitable products by specification, material or equipment model.', data-zh='深圳市创鸿信工贸有限公司提供 O 型圈、液压密封件、气动密封件、油封及各类特种密封产品，并可根据客户提供的规格尺寸、材料要求或设备型号，协助进行产品匹配与采购配套。') Shenzhen CHX Industrial & Trading Co., Ltd. supplies O-rings, hydraulic seals, pneumatic seals, oil seals and specialized sealing components. We help businesses source suitable products by specification, material or equipment model.
+                        .masthead-actions
+                            a.btn.btn-primary.btn-xl(href='products.html', data-i18n='home.hero.cta1', data-en='Explore Products', data-zh='查看产品') Explore Products
+                            a.btn.btn-outline-dark.btn-xl(href='contact.html', data-i18n='home.hero.cta2', data-en='Request a Quote', data-zh='获取报价') Request a Quote
+                    .masthead-visual
+                        figure.masthead-photo.masthead-photo-main
+                            img(src='products/液压油封/液压油封_1.png', alt='Blue hydraulic seals', loading='eager', fetchpriority='high', decoding='async')
+                            figcaption(data-i18n='home.hero.image.hydraulic', data-en='Hydraulic Seals', data-zh='液压密封件') Hydraulic Seals
+                        figure.masthead-photo.masthead-photo-secondary
+                            img(src='products/O-Rings/O-Rings_1.jpg', alt='Red and white O-rings', loading='eager', decoding='async')
+                            figcaption(data-i18n='home.hero.image.orings', data-en='O-Rings', data-zh='O 型圈') O-Rings
 
         section.home-stats
             .container

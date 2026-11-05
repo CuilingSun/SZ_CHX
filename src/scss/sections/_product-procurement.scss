@@ -1,0 +1,477 @@
+// B2B detail layout used by the U-Cups and TC Oil Seals pilot pages.
+body.product-procurement-page #mainNav {
+    background-color: $navy;
+}
+
+.product-procurement {
+    padding: 12rem 0 5rem;
+    background: linear-gradient(180deg, #f8f9fb 0, $white 36rem);
+    color: $navy;
+
+    .product-back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin-bottom: 2rem;
+        color: $navy;
+        font-family: $headings-font-family;
+        font-size: 0.78rem;
+        font-weight: $font-weight-bold;
+        letter-spacing: 0.07em;
+        text-decoration: none;
+        text-transform: uppercase;
+
+        &:hover,
+        &:focus-visible {
+            color: $primary;
+        }
+    }
+
+    .product-back-icon {
+        color: $primary;
+        font-size: 1.3rem;
+        line-height: 1;
+    }
+
+    .product-procurement-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 5rem);
+        padding-bottom: 4.5rem;
+    }
+
+    .product-procurement-gallery,
+    .product-procurement-intro {
+        min-width: 0;
+    }
+
+    .product-procurement-gallery {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba($navy, 0.1);
+        border-radius: 0.8rem;
+        background-color: $white;
+        box-shadow: 0 0.8rem 2rem rgba($navy, 0.08);
+    }
+
+    .product-procurement-gallery-track {
+        display: flex;
+        transition: transform 0.35s ease;
+    }
+
+    .product-procurement-gallery-slide {
+        flex: 0 0 100%;
+        min-width: 0;
+        margin: 0;
+
+        img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            background-color: $white;
+        }
+    }
+
+    .product-procurement-gallery-slide-contain img {
+        object-fit: contain;
+    }
+
+    .product-procurement-gallery-control {
+        position: absolute;
+        top: 50%;
+        z-index: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.6rem;
+        height: 2.6rem;
+        padding: 0;
+        border: 1px solid rgba($navy, 0.14);
+        border-radius: 50%;
+        background-color: rgba($white, 0.92);
+        color: $navy;
+        box-shadow: 0 0.3rem 0.9rem rgba($navy, 0.12);
+        transform: translateY(-50%);
+
+        &:hover,
+        &:focus-visible {
+            background-color: $navy;
+            color: $white;
+        }
+
+        svg {
+            width: 1.35rem;
+            height: 1.35rem;
+
+            path {
+                fill: none;
+                stroke: currentColor;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+                stroke-width: 2;
+            }
+        }
+    }
+
+    .product-procurement-gallery-control-prev {
+        left: 0.85rem;
+    }
+
+    .product-procurement-gallery-control-next {
+        right: 0.85rem;
+    }
+
+    .product-procurement-eyebrow {
+        margin-bottom: 0.8rem;
+        color: $primary;
+        font-family: $headings-font-family;
+        font-size: 0.72rem;
+        font-weight: $font-weight-bold;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+    }
+
+    .product-procurement-intro h1 {
+        margin-bottom: 1.25rem;
+        color: $navy;
+        font-size: clamp(2.6rem, 4vw, 4rem);
+        line-height: 1.12;
+    }
+
+    .product-procurement-lead {
+        max-width: 36rem;
+        margin-bottom: 1.8rem;
+        color: $gray-700;
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+
+    .product-procurement-hero-actions,
+    .product-procurement-document-actions,
+    .product-procurement-quote-actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem 1.4rem;
+    }
+
+    .product-procurement-inline-link {
+        color: $navy;
+        font-family: $headings-font-family;
+        font-size: 0.9rem;
+        font-weight: $font-weight-bold;
+        text-decoration-color: rgba($navy, 0.35);
+        text-underline-offset: 0.25em;
+
+        &:hover,
+        &:focus-visible {
+            color: $primary;
+        }
+    }
+
+    .product-procurement-section {
+        padding: 3.5rem 0;
+        border-top: 1px solid rgba($navy, 0.1);
+        scroll-margin-top: 8rem;
+    }
+
+    .product-procurement-section-heading {
+        max-width: 47rem;
+        margin-bottom: 2rem;
+
+        h2 {
+            margin-bottom: 0.8rem;
+            color: $navy;
+            font-size: clamp(1.8rem, 2.7vw, 2.5rem);
+        }
+
+        > p:last-child {
+            margin-bottom: 0;
+            color: $gray-700;
+            line-height: 1.7;
+        }
+    }
+
+    &.product-procurement-streamlined {
+        .product-procurement-hero {
+            padding-bottom: 2.5rem;
+        }
+
+        #technical-specifications {
+            padding-top: 2.5rem;
+        }
+    }
+
+    .product-procurement-feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .product-procurement-feature {
+        padding: 1.5rem;
+        border: 1px solid rgba($navy, 0.1);
+        border-radius: 0.75rem;
+        background-color: $white;
+
+        h3 {
+            margin-bottom: 0.65rem;
+            color: $navy;
+            font-size: 1rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: $gray-700;
+            font-size: 0.92rem;
+            line-height: 1.65;
+        }
+    }
+
+    .product-procurement-table-wrap {
+        overflow: hidden;
+        border: 1px solid rgba($navy, 0.12);
+        border-radius: 0.75rem;
+        background-color: $white;
+    }
+
+    .product-procurement-spec-table {
+        width: 100%;
+        border-collapse: collapse;
+
+        tr + tr {
+            border-top: 1px solid rgba($navy, 0.09);
+        }
+
+        th,
+        td {
+            padding: 1rem 1.25rem;
+            vertical-align: top;
+            line-height: 1.55;
+        }
+
+        th {
+            width: 31%;
+            color: $navy;
+            background-color: rgba($navy, 0.035);
+            font-family: $headings-font-family;
+            font-size: 0.9rem;
+            font-weight: $font-weight-bold;
+        }
+
+        td {
+            color: $gray-700;
+            font-size: 0.94rem;
+        }
+    }
+
+    .product-procurement-info-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+        margin: 0 0 3.5rem;
+    }
+
+    .product-procurement-info-card {
+        padding: 1.8rem;
+        border: 1px solid rgba($navy, 0.1);
+        border-radius: 0.75rem;
+        background-color: #f8f9fb;
+
+        h2 {
+            margin-bottom: 1rem;
+            color: $navy;
+            font-size: 1.45rem;
+        }
+
+        > p:last-child {
+            margin-bottom: 0;
+        }
+
+        > p:not(.product-procurement-eyebrow) {
+            color: $gray-700;
+            line-height: 1.7;
+        }
+    }
+
+    .product-procurement-documents {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 2rem;
+        margin-bottom: 3.5rem;
+        border: 1px solid rgba($navy, 0.1);
+        border-radius: 0.75rem;
+        background-color: $white;
+
+        h2 {
+            margin-bottom: 0.55rem;
+            color: $navy;
+            font-size: 1.5rem;
+        }
+
+        .product-procurement-documents-copy > p:last-child {
+            max-width: 39rem;
+            margin-bottom: 0;
+            color: $gray-700;
+            line-height: 1.65;
+        }
+
+        .btn-outline-dark {
+            border-color: $navy;
+            color: $navy;
+
+            &:disabled {
+                opacity: 1;
+                border-color: $navy;
+                background-color: $white;
+                color: $navy;
+            }
+
+            &:hover,
+            &:focus-visible {
+                background-color: $navy;
+                color: $white;
+            }
+        }
+    }
+
+    .product-procurement-document-actions {
+        flex: 0 0 auto;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .product-procurement-quote {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 2.4rem;
+        border-radius: 0.85rem;
+        background-color: $navy;
+        color: $white;
+
+        h2 {
+            color: $white;
+            font-size: 1.8rem;
+        }
+
+        .product-procurement-quote-copy > p:last-child {
+            margin-bottom: 0;
+            color: rgba($white, 0.78);
+            line-height: 1.65;
+        }
+    }
+
+    .product-procurement-quote-actions {
+        flex: 0 0 auto;
+        margin-left: auto;
+    }
+}
+
+@include media-breakpoint-down(lg) {
+    .product-procurement {
+        .product-procurement-hero {
+            grid-template-columns: 1fr;
+        }
+
+        .product-procurement-intro {
+            order: -1;
+        }
+
+        .product-procurement-gallery {
+            max-width: 42rem;
+        }
+
+        .product-procurement-documents,
+        .product-procurement-quote {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .product-procurement-document-actions,
+        .product-procurement-quote-actions {
+            flex-direction: row;
+            align-items: center;
+        }
+    }
+}
+
+@include media-breakpoint-down(md) {
+    .product-procurement {
+        padding: 8.5rem 0 3.5rem;
+
+        .product-procurement-hero {
+            gap: 2rem;
+            padding-bottom: 3rem;
+        }
+
+        &.product-procurement-streamlined {
+            .product-procurement-hero {
+                padding-bottom: 1.8rem;
+            }
+
+            #technical-specifications {
+                padding-top: 1.8rem;
+            }
+        }
+
+        .product-procurement-feature-grid,
+        .product-procurement-info-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .product-procurement-section {
+            padding: 2.7rem 0;
+        }
+
+        .product-procurement-info-grid,
+        .product-procurement-documents {
+            margin-bottom: 2.7rem;
+        }
+
+        .product-procurement-documents,
+        .product-procurement-quote {
+            padding: 1.5rem;
+        }
+    }
+}
+
+@include media-breakpoint-down(sm) {
+    .product-procurement {
+        .product-procurement-hero-actions,
+        .product-procurement-document-actions,
+        .product-procurement-quote-actions {
+            align-items: stretch;
+            flex-direction: column;
+        }
+
+        .product-procurement-hero-actions .btn,
+        .product-procurement-quote-actions .btn {
+            width: 100%;
+        }
+
+        .product-procurement-spec-table {
+            th,
+            td {
+                padding: 0.85rem;
+                font-size: 0.85rem;
+                overflow-wrap: anywhere;
+            }
+
+            th {
+                width: 38%;
+            }
+        }
+    }
+}
+
+@include media-breakpoint-up(xl) {
+    .product-procurement .product-procurement-quote-copy > p:last-child {
+        white-space: nowrap;
+    }
+}

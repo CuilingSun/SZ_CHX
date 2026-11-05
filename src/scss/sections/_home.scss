@@ -54,7 +54,9 @@
 
 .home-stats {
     padding: 0;
-    background-color: $navy;
+    border-top: 1px solid rgba($navy, 0.08);
+    border-bottom: 1px solid rgba($navy, 0.08);
+    background-color: $white;
 
     .home-stats-grid {
         display: grid;
@@ -64,7 +66,7 @@
     .home-stat {
         padding: 2rem 1.5rem;
         text-align: center;
-        border-right: 1px solid rgba($white, 0.1);
+        border-right: 1px solid rgba($navy, 0.1);
 
         &:last-child {
             border-right: none;
@@ -80,7 +82,7 @@
         }
 
         span {
-            color: rgba($white, 0.65);
+            color: $gray-600;
             font-size: 0.88rem;
             line-height: 1.5;
         }
@@ -101,7 +103,7 @@
 
     .home-product-card {
         display: block;
-        padding: 2rem 1.5rem;
+        overflow: hidden;
         border: 1px solid rgba($navy, 0.1);
         border-top: 3px solid rgba($navy, 0.1);
         border-radius: 0.75rem;
@@ -116,17 +118,20 @@
             text-decoration: none;
         }
 
-        .home-product-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 3.5rem;
-            height: 3.5rem;
-            margin-bottom: 1.25rem;
-            border-radius: 50%;
-            background: linear-gradient(135deg, rgba($primary, 0.15), rgba($primary, 0.06));
-            color: shade-color($primary, 10%);
-            font-size: 1.2rem;
+        .home-product-image {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            background-color: $gray-100;
+        }
+
+        .home-product-image--orings {
+            object-position: center top;
+        }
+
+        .home-product-content {
+            padding: 1.5rem;
         }
 
         h3 {
@@ -300,10 +305,10 @@
 
     .home-stats .home-stat {
         border-right: none;
-        border-bottom: 1px solid rgba($white, 0.1);
+        border-bottom: 1px solid rgba($navy, 0.1);
 
         &:nth-child(2n) {
-            border-bottom: 1px solid rgba($white, 0.1);
+            border-bottom: 1px solid rgba($navy, 0.1);
         }
 
         &:nth-last-child(-n+2) {

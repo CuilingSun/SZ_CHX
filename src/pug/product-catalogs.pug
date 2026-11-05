@@ -1,0 +1,18 @@
+-
+    const pageTitle = 'CHX - Product Catalogs'
+    const pageTitleEn = pageTitle
+    const pageTitleZh = '创鸿信 - 产品目录下载'
+    const currentPage = 'product-catalogs'
+    const resourceTitleEn = 'Product Catalogs'
+    const resourceTitleZh = '产品目录下载'
+    const resourceDescriptionEn = 'A section for product specifications, technical PDFs and catalogs organized by product category.'
+    const resourceDescriptionZh = '按产品类别整理规格书、技术 PDF 与产品目录的栏目。'
+
+doctype html
+html(lang='en')
+    include includes/site-head.pug
+
+    body.resource-category-page(data-page=currentPage, data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
+        include includes/site-nav.pug
+        include includes/sections/resource-category-shell.pug
+        include includes/site-footer.pug

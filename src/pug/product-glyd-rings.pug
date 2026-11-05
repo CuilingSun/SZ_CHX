@@ -1,49 +1,27 @@
 -
-    const pageTitle = 'CHX - Glyd Rings / Step Seals'
-    const pageTitleEn = 'CHX - Glyd Rings / Step Seals'
-    const pageTitleZh = '创鸿信 - 格莱圈 / 斯特封'
-    const currentPage = 'products'
-    const heroKey = 'productDetail.glydRings.hero'
-    const heroEyebrowEn = 'Product Details'
-    const heroEyebrowZh = '产品详情'
-    const heroTitleEn = 'Glyd Rings / Step Seals'
-    const heroTitleZh = '格莱圈 / 斯特封'
-    const heroTextEn = 'Engineered low-friction sealing solutions for hydraulic pistons and rods in demanding reciprocating systems.'
-    const heroTextZh = '适用于液压活塞和活塞杆的工程密封方案，常见于高要求往复动态系统。'
-    const heroText = heroTextEn
-    const productImage = 'products/格莱圈/格莱圈_1.JPG'
+    const pageTitle = "CHX - Glyd Rings / Step Seals"
+    const pageTitleEn = "CHX - Glyd Rings / Step Seals"
+    const pageTitleZh = "创鸿信 - 格莱圈 / 斯特封"
+    const currentPage = "products"
+    const productImage = "products/格莱圈/格莱圈_1.JPG"
     const productImages = [
         {
-            src: 'products/格莱圈/格莱圈_1.JPG',
-            altEn: 'Glyd Ring product image 1',
-            altZh: '格莱圈产品图片 1'
+            "src": "products/格莱圈/格莱圈_1.JPG",
+            "altEn": "Glyd Ring product image 1",
+            "altZh": "格莱圈产品图片 1"
         }
     ]
-    const productNameEn = 'Glyd Rings / Step Seals'
-    const productNameZh = '格莱圈 / 斯特封'
-    const productLeadEn = 'A practical choice for hydraulic actuators that need low friction, smooth reciprocating motion, and dependable sealing efficiency.'
-    const productLeadZh = '适用于对低摩擦、往复平顺性和密封效率都有要求的液压执行机构。'
-    const productDescriptionEn = 'Glyd Rings and Step Seals are PTFE-based engineered sealing solutions used in hydraulic piston and rod positions where low friction, reduced stick-slip, and stable sealing performance are required.'
-    const productDescriptionZh = '格莱圈与斯特封属于 PTFE 基工程密封方案，常用于液压活塞和活塞杆位置，兼顾低摩擦、低爬行和稳定密封表现。'
-    const featureTitle1En = 'Low-Friction Sealing'
-    const featureTitle1Zh = '低摩擦密封'
-    const featureText1En = 'Helps reduce stick-slip and breakout force in hydraulic cylinder applications.'
-    const featureText1Zh = '有助于降低液压缸运行中的爬行现象和启动阻力。'
-    const featureTitle2En = 'Piston / Rod Applications'
-    const featureTitle2Zh = '活塞 / 活塞杆应用'
-    const featureText2En = 'Suitable for reciprocating piston and rod sealing positions in precision hydraulic assemblies.'
-    const featureText2Zh = '适用于精密液压系统中的活塞和活塞杆往复密封位置。'
-    const featureTitle3En = 'Engineered Performance'
-    const featureTitle3Zh = '工程密封表现'
-    const featureText3En = 'The sealing structure supports reliable service life, wear resistance, and smooth motion in demanding hydraulic equipment.'
-    const featureText3Zh = '在高要求液压设备中兼顾使用寿命、耐磨表现和运动平顺性。'
+    const productNameEn = "Glyd Rings / Step Seals"
+    const productNameZh = "格莱圈 / 斯特封"
+    const productSlug = "glyd-rings"
+
+include includes/product-catalog-content.pug
 
 doctype html
 html(lang='en')
     include includes/site-head.pug
 
-    body(data-page='products', data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
+    body.product-procurement-page(data-page='products', data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
         include includes/site-nav.pug
-        include includes/subpage-hero.pug
-        include includes/sections/product-detail.pug
+        include includes/sections/product-procurement.pug
         include includes/site-footer.pug

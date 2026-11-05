@@ -270,6 +270,7 @@ window.addEventListener('DOMContentLoaded', event => {
         const nextButton = gallery.querySelector('[data-product-gallery-next]');
         const indicators = Array.from(gallery.querySelectorAll('[data-product-gallery-indicator]'));
         const intervalMs = Number(gallery.dataset.galleryInterval) || 2200;
+        const manualOnly = gallery.dataset.galleryManualOnly === 'true';
 
         if (slides.length <= 1 || !track) {
             return;
@@ -300,6 +301,7 @@ window.addEventListener('DOMContentLoaded', event => {
 
         const startAutoAdvance = function () {
             clearInterval(autoAdvanceTimer);
+            if (manualOnly) return;
             autoAdvanceTimer = window.setInterval(() => {
                 setActiveSlide(activeIndex + 1);
             }, intervalMs);

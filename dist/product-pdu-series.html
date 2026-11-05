@@ -21,13 +21,12 @@
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Heading font-->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
     </head>
-    <body data-page="products" data-title-en="CHX - PDU Series" data-title-zh="创鸿信 - PDU 系列">
+    <body class="product-procurement-page" data-page="products" data-title-en="CHX - PDU Series" data-title-zh="创鸿信 - PDU 系列">
         <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
             <div class="container">
                 <a class="navbar-brand" href="home.html"><img src="assets/img/CHX_logo.png" alt="CHX logo" /></a>
@@ -40,7 +39,7 @@
                         <li class="nav-item"><a class="nav-link" href="home.html" data-i18n="nav.home" data-en="Home" data-zh="首页">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about" data-en="About" data-zh="关于我们">About</a></li>
                         <li class="nav-item"><a class="nav-link active" href="products.html" data-i18n="nav.products" data-en="Products" data-zh="产品中心">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="materials.html" data-i18n="nav.materials" data-en="Materials" data-zh="材料与特性">Materials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="technical-resources.html" data-i18n="nav.technicalResources" data-en="Technical Resources" data-zh="技术资料">Technical Resources</a></li>
                         <li class="nav-item"><a class="nav-link" href="industries.html" data-i18n="nav.industries" data-en="Industries" data-zh="应用行业">Industries</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact" data-en="Contact" data-zh="联系我们">Contact</a></li>
                         <li class="nav-item nav-language-item"><button class="nav-language-toggle" id="languageToggle" type="button" data-label-en="中文" data-label-zh="EN" aria-label="Switch language">中文</button></li>
@@ -48,72 +47,85 @@
                 </div>
             </div>
         </nav>
-        <header class="subpage-hero">
-            <div class="container">
-                <div class="subpage-hero-subheading" data-i18n="productDetail.pneumaticSealSeries.hero.eyebrow" data-en="Product Details" data-zh="产品详情">Product Details</div>
-                <div class="subpage-hero-heading text-uppercase" data-i18n="productDetail.pneumaticSealSeries.hero.title" data-en="PDU Series" data-zh="PDU 系列">PDU Series</div>
-                <p class="subpage-hero-copy mx-auto" data-i18n="productDetail.pneumaticSealSeries.hero.text" data-en="Pneumatic sealing profiles for reciprocating cylinder applications requiring low friction and reliable sealing." data-zh="适用于往复气缸工况的气动密封系列，具有低摩擦与可靠密封性能。">Pneumatic sealing profiles for reciprocating cylinder applications requiring low friction and reliable sealing.</p>
-            </div>
-        </header>
-        <section class="page-section product-detail-section">
+        <main class="product-procurement product-procurement-streamlined">
             <div class="container">
                 <a class="product-back-link" href="products.html" data-product-back-link="true">
                     <span class="product-back-icon" aria-hidden="true">←</span>
                     <span data-i18n="productDetail.back" data-en="Back to Product Center" data-zh="返回产品中心">Back to Product Center</span>
                 </a>
-                <div class="row g-5 align-items-start">
-                    <div class="col-lg-5">
-                        <div class="product-detail-media" data-product-gallery="true" data-gallery-interval="2200">
-                            <div class="product-detail-gallery-track" data-product-gallery-track="true">
-                                <div class="product-detail-gallery-slide is-active" data-product-gallery-slide="true"><img class="img-fluid" src="products/PDU/PDU_1.jpg" alt="PDU Series product image 1" data-i18n="productDetail.gallery.1.alt" data-en="PDU Series product image 1" data-zh="PDU 系列产品图片 1" /></div>
-                                <div class="product-detail-gallery-slide" data-product-gallery-slide="true"><img class="img-fluid" src="products/PDU/PDU_2.jpg" alt="PDU Series product image 2" data-i18n="productDetail.gallery.2.alt" data-en="PDU Series product image 2" data-zh="PDU 系列产品图片 2" /></div>
-                                <div class="product-detail-gallery-slide" data-product-gallery-slide="true"><img class="img-fluid" src="products/PDU/PDU_3.jpg" alt="PDU Series product image 3" data-i18n="productDetail.gallery.3.alt" data-en="PDU Series product image 3" data-zh="PDU 系列产品图片 3" /></div>
-                                <div class="product-detail-gallery-slide product-detail-gallery-slide-contain" data-product-gallery-slide="true"><img class="img-fluid" src="products/PDU/PDU_4.jpg" alt="PDU Series product image 4" data-i18n="productDetail.gallery.4.alt" data-en="PDU Series product image 4" data-zh="PDU 系列产品图片 4" /></div>
-                            </div>
-                            <button class="product-detail-gallery-control product-detail-gallery-control-prev" type="button" aria-label="Previous image" data-product-gallery-prev="true">
-                                <svg class="product-detail-gallery-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5L8 12L15 19"></path></svg>
-                            </button>
-                            <button class="product-detail-gallery-control product-detail-gallery-control-next" type="button" aria-label="Next image" data-product-gallery-next="true">
-                                <svg class="product-detail-gallery-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5L16 12L9 19"></path></svg>
-                            </button>
-                            <div class="product-detail-gallery-indicators">
-                                <button class="product-detail-gallery-indicator is-active" type="button" aria-label="Go to image 1" data-product-gallery-indicator="true" data-gallery-index="0"></button>
-                                <button class="product-detail-gallery-indicator" type="button" aria-label="Go to image 2" data-product-gallery-indicator="true" data-gallery-index="1"></button>
-                                <button class="product-detail-gallery-indicator" type="button" aria-label="Go to image 3" data-product-gallery-indicator="true" data-gallery-index="2"></button>
-                                <button class="product-detail-gallery-indicator" type="button" aria-label="Go to image 4" data-product-gallery-indicator="true" data-gallery-index="3"></button>
-                            </div>
+                <div class="product-procurement-hero">
+                    <div class="product-procurement-gallery" data-product-gallery="true" data-gallery-manual-only="true">
+                        <div class="product-procurement-gallery-track" data-product-gallery-track="true">
+                            <figure class="product-procurement-image product-procurement-gallery-slide is-active" data-product-gallery-slide="true"><img src="products/PDU/PDU_1.jpg" alt="PDU Series product image 1 / PDU 系列产品图片 1" loading="eager" decoding="async" /></figure>
+                            <figure class="product-procurement-image product-procurement-gallery-slide" data-product-gallery-slide="true"><img src="products/PDU/PDU_2.jpg" alt="PDU Series product image 2 / PDU 系列产品图片 2" loading="eager" decoding="async" /></figure>
+                            <figure class="product-procurement-image product-procurement-gallery-slide" data-product-gallery-slide="true"><img src="products/PDU/PDU_3.jpg" alt="PDU Series product image 3 / PDU 系列产品图片 3" loading="eager" decoding="async" /></figure>
+                            <figure class="product-procurement-image product-procurement-gallery-slide product-procurement-gallery-slide-contain" data-product-gallery-slide="true"><img src="products/PDU/PDU_4.jpg" alt="PDU Series product image 4 / PDU 系列产品图片 4" loading="eager" decoding="async" /></figure>
                         </div>
+                        <button class="product-procurement-gallery-control product-procurement-gallery-control-prev" type="button" aria-label="上一张 / Previous image" data-product-gallery-prev="true">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5L8 12L15 19"></path></svg>
+                        </button>
+                        <button class="product-procurement-gallery-control product-procurement-gallery-control-next" type="button" aria-label="下一张 / Next image" data-product-gallery-next="true">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5L16 12L9 19"></path></svg>
+                        </button>
                     </div>
-                    <div class="col-lg-7">
-                        <div class="product-detail-panel">
-                            <p class="product-detail-kicker" data-i18n="productDetail.label" data-en="Industrial Product" data-zh="工业产品">Industrial Product</p>
-                            <h2 class="product-detail-title" data-i18n="productDetail.title" data-en="PDU Series" data-zh="PDU 系列">PDU Series</h2>
-                            <p class="product-detail-lead" data-i18n="productDetail.lead" data-en="Designed for pneumatic cylinders that need dependable sealing contact, low running resistance, and steady reciprocating performance." data-zh="适用于要求密封接触稳定、运行阻力较低且往复动作平稳的气缸系统。">Designed for pneumatic cylinders that need dependable sealing contact, low running resistance, and steady reciprocating performance.</p>
-                            <p class="product-detail-description" data-i18n="productDetail.description" data-en="PDU series profiles are often used in reciprocating pneumatic cylinders where sealing efficiency, wear balance, and service consistency are important for long-term operation." data-zh="PDU 系列常用于往复气缸密封位置，兼顾密封效率、耐磨平衡和长期使用稳定性。">PDU series profiles are often used in reciprocating pneumatic cylinders where sealing efficiency, wear balance, and service consistency are important for long-term operation.</p>
-                            <div class="product-detail-feature-grid">
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature1.title" data-en="Reciprocating Service" data-zh="往复工况">Reciprocating Service</h3>
-                                    <p data-i18n="productDetail.feature1.text" data-en="Suitable for cylinder applications with frequent reciprocating motion and continuous sealing contact." data-zh="适用于频繁往复动作和持续密封接触的气缸工况。">Suitable for cylinder applications with frequent reciprocating motion and continuous sealing contact.</p>
-                                </div>
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature2.title" data-en="Low Running Resistance" data-zh="低运行阻力">Low Running Resistance</h3>
-                                    <p data-i18n="productDetail.feature2.text" data-en="Helps reduce friction during cylinder travel while maintaining dependable air retention." data-zh="在保持稳定气密的同时，有助于降低气缸运行过程中的摩擦阻力。">Helps reduce friction during cylinder travel while maintaining dependable air retention.</p>
-                                </div>
-                                <div class="product-detail-feature">
-                                    <h3 data-i18n="productDetail.feature3.title" data-en="Stable Service Life" data-zh="稳定寿命">Stable Service Life</h3>
-                                    <p data-i18n="productDetail.feature3.text" data-en="Supports practical wear performance and service consistency in routine pneumatic applications." data-zh="在常规气动应用中具备较好的耐磨寿命和使用一致性。">Supports practical wear performance and service consistency in routine pneumatic applications.</p>
-                                </div>
-                            </div>
+                    <div class="product-procurement-intro">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.eyebrow" data-en="INDUSTRIAL SEALING PRODUCTS" data-zh="工业密封产品">INDUSTRIAL SEALING PRODUCTS</p>
+                        <h1 data-i18n="productDetail.procurement.title" data-en="PDU Series" data-zh="PDU 系列">PDU Series</h1>
+                        <p class="product-procurement-lead" data-i18n="productDetail.procurement.description" data-en="PDU is a pneumatic sealing profile used in reciprocating air cylinders." data-zh="PDU 系列为用于气缸往复运动部位的气动密封截面。">PDU is a pneumatic sealing profile used in reciprocating air cylinders.</p>
+                        <div class="product-procurement-hero-actions">
+                            <a class="btn btn-primary btn-xl" href="contact.html?product=PDU%20Series#contact" data-i18n="productDetail.procurement.quoteTop" data-en="Request a Quote" data-zh="获取报价">Request a Quote</a>
+                            <a class="product-procurement-inline-link" href="#technical-specifications" data-i18n="productDetail.procurement.viewSpecs" data-en="View technical details" data-zh="查看技术参数">View technical details</a>
                         </div>
                     </div>
                 </div>
+                <section class="product-procurement-section" id="technical-specifications">
+                    <div class="product-procurement-section-heading">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.specLabel" data-en="TECHNICAL DATA" data-zh="技术资料">TECHNICAL DATA</p>
+                        <h2 data-i18n="productDetail.procurement.specTitle" data-en="Product Technical Information" data-zh="产品技术信息">Product Technical Information</h2>
+                    </div>
+                    <div class="product-procurement-table-wrap">
+                        <table class="product-procurement-spec-table">
+                            <tbody>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec1.label" data-en="Product type" data-zh="产品类型">Product type</th>
+                                    <td data-i18n="productDetail.procurement.spec1.value" data-en="Pneumatic cylinder seal" data-zh="气缸密封件">Pneumatic cylinder seal</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec2.label" data-en="Reference series" data-zh="参考系列">Reference series</th>
+                                    <td data-i18n="productDetail.procurement.spec2.value" data-en="PDU" data-zh="PDU">PDU</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" data-i18n="productDetail.procurement.spec3.label" data-en="Application" data-zh="应用部位">Application</th>
+                                    <td data-i18n="productDetail.procurement.spec3.value" data-en="Reciprocating air cylinder" data-zh="往复运动气缸">Reciprocating air cylinder</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="product-procurement-documents" id="product-documents">
+                    <div class="product-procurement-documents-copy">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.docLabel" data-en="PRODUCT DOCUMENTS" data-zh="产品资料">PRODUCT DOCUMENTS</p>
+                        <h2 data-i18n="productDetail.procurement.docTitle" data-en="Technical Documents" data-zh="技术资料">Technical Documents</h2>
+                        <p data-i18n="productDetail.procurement.docText" data-en="For product selection, share a part number, drawing or required dimensions with CHX." data-zh="选型时可提供型号、图纸或所需尺寸，便于核对对应产品。">For product selection, share a part number, drawing or required dimensions with CHX.</p>
+                    </div>
+                    <div class="product-procurement-document-actions"><button class="btn btn-outline-dark" type="button" disabled data-i18n="productDetail.procurement.preview" data-en="View PDF" data-zh="预览 PDF">View PDF</button></div>
+                </section>
+                <section class="product-procurement-quote">
+                    <div class="product-procurement-quote-copy">
+                        <p class="product-procurement-eyebrow" data-i18n="productDetail.procurement.quoteLabel" data-en="SOURCING SUPPORT" data-zh="采购配套">SOURCING SUPPORT</p>
+                        <h2 data-i18n="productDetail.procurement.quoteTitle" data-en="Request a Quote" data-zh="获取产品报价">Request a Quote</h2>
+                        <p data-i18n="productDetail.procurement.quoteText" data-en="Share part number or size, material, quantity and equipment model (if available)." data-zh="请提供型号或尺寸、材料、数量及设备型号（如有）。我们可协助核对合适的采购方案。">Share part number or size, material, quantity and equipment model (if available).</p>
+                    </div>
+                    <div class="product-procurement-quote-actions"><a class="btn btn-primary btn-xl" href="contact.html?product=PDU%20Series#contact" data-i18n="productDetail.procurement.quoteBottom" data-en="Request a Quote" data-zh="获取报价">Request a Quote</a></div>
+                </section>
             </div>
-        </section>
+        </main>
         <footer class="footer">
             <div class="container">
                 <div class="footer-main">
                     <div class="footer-brand">
                         <a class="footer-brand-name" href="home.html" data-i18n="footer.brand" data-en="CHX" data-zh="创鸿信">CHX</a>
+                        <p class="footer-company-name" data-i18n="footer.companyName" data-en="Shenzhen CHX Industrial &amp; Trading Co., Ltd." data-zh="深圳市创鸿信工贸有限公司">Shenzhen CHX Industrial & Trading Co., Ltd.</p>
                         <p class="footer-brand-copy" data-i18n="footer.brand.copy" data-en="Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications." data-zh="为液压、气动及工业应用提供密封产品与实用解决方案。">Sealing products and practical solutions for hydraulic, pneumatic, and industrial applications.</p>
                     </div>
                     <div class="footer-links">
