@@ -12,6 +12,7 @@
 }
 
 .dimensions-feature {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 1.1rem;
@@ -19,6 +20,33 @@
     border: 1px solid rgba($navy, 0.1);
     border-radius: 0.75rem;
     background: #edf4fa;
+}
+
+.dimensions-feature-main {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 1.1rem;
+    min-width: 0;
+    color: $navy;
+    text-decoration: none;
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+    }
+
+    &:focus-visible::after {
+        outline: 2px solid $primary;
+        outline-offset: 2px;
+        border-radius: 0.75rem;
+    }
+}
+
+.dimensions-feature-download {
+    position: relative;
+    z-index: 1;
 }
 
 .dimensions-feature-icon {
@@ -165,6 +193,10 @@
 
 .catalogs-page {
     padding-top: 12rem;
+
+    .dimensions-feature {
+        min-height: 9rem;
+    }
 
     .dimensions-feature-pdf {
         margin-top: 1.6rem;

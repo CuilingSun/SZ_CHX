@@ -289,6 +289,10 @@
                 row('Application', '应用部位', 'Reciprocating air cylinder', '往复运动气缸')
             ]
         }
+        if (slug !== 'pdi-series') {
+            catalog[slug].docEn = `The ${seriesEn} reference PDF includes a profile drawing and size table.`
+            catalog[slug].docZh = `${seriesZh} 系列参考 PDF 含截面示意图及规格尺寸表。`
+        }
     }
     catalog['pneumatic-seal-series'] = {
         en: 'Pneumatic seal profiles for reciprocating air cylinders, including the MYA, PDU, PSD, PDI, EM and EU series.',
