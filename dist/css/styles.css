@@ -12554,6 +12554,9 @@ body.technical-resources-page .technical-resources-grid {
   border-radius: 0.75rem;
   background: #edf4fa;
 }
+.dimensions-feature:hover, .dimensions-feature:focus-within {
+  border-color: rgba(224, 92, 26, 0.6);
+}
 
 .dimensions-feature-main {
   display: flex;

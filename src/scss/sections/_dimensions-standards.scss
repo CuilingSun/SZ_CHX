@@ -20,6 +20,11 @@
     border: 1px solid rgba($navy, 0.1);
     border-radius: 0.75rem;
     background: #edf4fa;
+
+    &:hover,
+    &:focus-within {
+        border-color: rgba($primary, 0.6);
+    }
 }
 
 .dimensions-feature-main {
