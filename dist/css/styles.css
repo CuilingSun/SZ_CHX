@@ -11569,7 +11569,7 @@ body[data-page=contact] section#contact {
 }
 .about-page .about-numbers-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.25rem;
 }
 .about-page .about-number-card {
@@ -11766,6 +11766,13 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
   display: none;
 }
 
+html:not([lang=zh-CN]) .about-page .about-value-title {
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  line-height: 1.35;
+  letter-spacing: 0;
+  white-space: normal;
+}
+
 @media (min-width: 992px) {
   .about-page .about-value-title,
   .about-page .about-cta-title {
@@ -11774,7 +11781,7 @@ html:not([lang=zh-CN]) .about-page .about-title-zh {
 }
 @media (max-width: 1199.98px) {
   .about-page .about-numbers-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .about-page .about-strengths-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -12413,7 +12420,7 @@ body.technical-resources-page .technical-resources-grid {
 
 .technical-resources-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.3rem;
 }
 
@@ -12524,6 +12531,228 @@ body.technical-resources-page .technical-resources-grid {
   }
   .technical-resource-card {
     padding: 1.4rem;
+  }
+}
+.dimensions-page {
+  padding: 9rem 0 4rem;
+  background: #fff;
+}
+.dimensions-page .technical-resources-back {
+  margin-bottom: 1.5rem;
+}
+.dimensions-page .technical-resources-heading {
+  margin-bottom: 1.7rem;
+}
+
+.dimensions-feature {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 1.3rem 1.5rem;
+  border: 1px solid rgba(13, 34, 64, 0.1);
+  border-radius: 0.75rem;
+  background: #edf4fa;
+}
+
+.dimensions-feature-icon {
+  display: grid;
+  flex: 0 0 3.2rem;
+  width: 3.2rem;
+  height: 3.2rem;
+  place-items: center;
+  border-radius: 0.7rem;
+  background: rgba(13, 34, 64, 0.08);
+  color: #0d2240;
+  font-size: 1.35rem;
+}
+
+.dimensions-feature-copy {
+  flex: 1;
+  min-width: 0;
+}
+.dimensions-feature-copy h2, .dimensions-feature-copy .h2 {
+  margin: 0 0 0.2rem;
+  color: #0d2240;
+  font-size: 1.3rem;
+}
+
+.dimensions-feature-subtitle,
+.dimensions-chart-subtitle {
+  margin: 0;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.dimensions-feature-description {
+  margin: 0.4rem 0 0;
+  color: #495463;
+}
+
+.dimensions-feature-pdf {
+  display: inline-block;
+  margin-top: 0.45rem;
+  color: #e05c1a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.dimensions-feature-download,
+.dimensions-chart-download {
+  display: grid;
+  flex: 0 0 2.7rem;
+  width: 2.7rem;
+  height: 2.7rem;
+  place-items: center;
+  border: 1px solid rgba(13, 34, 64, 0.14);
+  border-radius: 0.55rem;
+  background: #fff;
+  color: #0d2240;
+  text-decoration: none;
+}
+.dimensions-feature-download:hover, .dimensions-feature-download:focus-visible,
+.dimensions-chart-download:hover,
+.dimensions-chart-download:focus-visible {
+  border-color: #e05c1a;
+  color: #e05c1a;
+}
+
+.dimensions-group {
+  margin-top: 1.8rem;
+}
+
+.dimensions-group-title {
+  margin-bottom: 0.85rem;
+  padding-left: 0.85rem;
+  border-left: 3px solid #e05c1a;
+  color: #0d2240;
+  font-size: 1.25rem;
+}
+
+.dimensions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.dimensions-chart-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 7.8rem;
+  padding: 1.05rem 1.2rem;
+  border: 1px solid rgba(13, 34, 64, 0.13);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+.dimensions-chart-card:has(.dimensions-chart-main[href]):hover {
+  border-color: rgba(224, 92, 26, 0.6);
+}
+
+.dimensions-chart-main {
+  color: #0d2240;
+  text-decoration: none;
+}
+.dimensions-chart-main[href]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.dimensions-chart-main h3, .dimensions-chart-main .h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+}
+
+.dimensions-chart-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 0.65rem;
+}
+
+.dimensions-pdf-label {
+  color: #e05c1a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.dimensions-chart-download {
+  position: relative;
+  z-index: 1;
+}
+
+.dimensions-chart-download-inactive {
+  color: #6c757d;
+}
+.dimensions-chart-download-inactive:hover {
+  border-color: rgba(13, 34, 64, 0.14);
+  color: #6c757d;
+}
+
+.catalogs-page {
+  padding-top: 12rem;
+}
+.catalogs-page .dimensions-feature-pdf {
+  margin-top: 1.6rem;
+}
+.catalogs-page .technical-resources-back {
+  margin-bottom: 3rem;
+}
+.catalogs-page .technical-resources-heading {
+  margin-bottom: 0.7rem;
+}
+.catalogs-page .dimensions-group {
+  margin-top: 4rem;
+  padding: 0;
+}
+.catalogs-page .dimensions-group-title {
+  margin-bottom: 0.45rem;
+}
+.catalogs-page .dimensions-chart-card {
+  min-height: 0;
+  padding: 0.9rem 1.1rem;
+}
+.catalogs-page .dimensions-chart-footer {
+  margin-top: 0;
+  padding-top: 0.45rem;
+}
+.catalogs-page .dimensions-chart-download {
+  flex-basis: 2.35rem;
+  width: 2.35rem;
+  height: 2.35rem;
+}
+
+html:not([lang=zh-CN]) .dimensions-feature-subtitle,
+html:not([lang=zh-CN]) .dimensions-chart-subtitle {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .dimensions-page {
+    padding-top: 7.5rem;
+  }
+  .catalogs-page {
+    padding-top: 9rem;
+  }
+  .dimensions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 575.98px) {
+  .dimensions-page {
+    padding: 7.3rem 0 3rem;
+  }
+  .catalogs-page {
+    padding-top: 8.5rem;
+  }
+  .dimensions-feature {
+    flex-wrap: wrap;
+    padding: 1.1rem;
+  }
+  .dimensions-feature-download {
+    margin-left: auto;
   }
 }
 .product-center {
@@ -14068,15 +14297,6 @@ section#contact .container {
 
 .contact-info-col {
   text-align: center;
-}
-
-.contact-info-col .contact-company-name {
-  max-width: 45rem;
-  margin: 0 auto 2rem;
-  color: #0d2240;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
-  line-height: 1.4;
 }
 
 .contact-kicker {

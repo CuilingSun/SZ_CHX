@@ -18,4 +18,9 @@ module.exports = function renderAssets() {
     if (fs.existsSync(productPdfsSourcePath)) {
         sh.cp('-R', productPdfsSourcePath, destPath);
     }
+
+    const companyCatalogPath = upath.resolve(upath.dirname(__filename), '../src/创鸿信画册.pdf');
+    if (fs.existsSync(companyCatalogPath)) {
+        sh.cp(companyCatalogPath, upath.join(destPath, 'product_pdfs/创鸿信画册.pdf'));
+    }
 };

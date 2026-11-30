@@ -1,12 +1,16 @@
 -
     const pageTitle = 'CHX - Product Catalogs'
-    const pageTitleEn = pageTitle
+    const pageTitleEn = 'CHX - Product Catalogs'
     const pageTitleZh = '创鸿信 - 产品目录下载'
     const currentPage = 'product-catalogs'
-    const resourceTitleEn = 'Product Catalogs'
-    const resourceTitleZh = '产品目录下载'
-    const resourceDescriptionEn = 'A section for product specifications, technical PDFs and catalogs organized by product category.'
-    const resourceDescriptionZh = '按产品类别整理规格书、技术 PDF 与产品目录的栏目。'
+    const charts = [
+        { key: 'din', titleZh: '公制 O 型圈', titleEn: 'Metric / DIN Size Chart', pdf: 'product_pdfs/oring_handbook_DIN.pdf' },
+        { key: 'as', titleZh: '美标 O 型圈', titleEn: 'AS568A Size Chart', pdf: 'product_pdfs/oring_handbook_AS.pdf' },
+        { key: 'jis', titleZh: '日标 O 型圈', titleEn: 'JIS B 2401 Size Chart', pdf: 'product_pdfs/oring_handbook_JIS.pdf' },
+        { key: 'kits', titleZh: 'O 型圈套盒', titleEn: 'O-Ring Kits', pdf: '' },
+        { key: 'dh', titleZh: 'DH 型防尘圈', titleEn: 'DH Wiper Seal', pdf: 'product_pdfs/DH_handbook.pdf' },
+        { key: 'un', titleZh: 'UN 型液压密封圈', titleEn: 'UN Hydraulic Seal', pdf: 'product_pdfs/UN_handbook.pdf' }
+    ]
 
 doctype html
 html(lang='en')
@@ -14,5 +18,35 @@ html(lang='en')
 
     body.resource-category-page(data-page=currentPage, data-title-en=pageTitleEn, data-title-zh=pageTitleZh)
         include includes/site-nav.pug
-        include includes/sections/resource-category-shell.pug
+        main.technical-resources.technical-resources-category.dimensions-page.catalogs-page
+            .container
+                a.technical-resources-back(href='technical-resources.html')
+                    span(aria-hidden='true') ←
+                    span(data-i18n='resources.back', data-en='Technical Resources', data-zh='返回技术资料') Technical Resources
+                header.technical-resources-heading
+                    p.technical-resources-eyebrow(data-i18n='resources.eyebrow', data-en='Resources', data-zh='技术支持') Resources
+                    h1(data-i18n='resources.category.title', data-en='Product Catalogs', data-zh='产品目录下载') Product Catalogs
+                    p.technical-resources-intro(data-i18n='resources.category.description', data-en='Browse CHX product literature and available seal size charts.', data-zh='查阅创鸿信产品画册与现有密封件规格表。') Browse CHX product literature and available seal size charts.
+
+                section.dimensions-feature(aria-label='CHX product catalog')
+                    .dimensions-feature-icon(aria-hidden='true')
+                        i.fa-solid.fa-book-open
+                    .dimensions-feature-copy
+                        h2(data-i18n='catalogs.company.title', data-en='CHX Product Specification Handbook', data-zh='创鸿信产品规格手册') CHX Product Specification Handbook
+                        p.dimensions-feature-subtitle CHX Product Specification Handbook
+                        span.dimensions-feature-pdf PDF
+                    a.dimensions-feature-download(href='product_pdfs/创鸿信画册.pdf', download='创鸿信画册.pdf', aria-label='Download CHX product specification handbook')
+                        i.fa-solid.fa-download(aria-hidden='true')
+
+                section.dimensions-group(aria-labelledby='catalog-oring-title')
+                    h2#catalog-oring-title.dimensions-group-title(data-i18n='dimensions.orings', data-en='O-Ring Size Charts', data-zh='O 型圈规格表') O-Ring Size Charts
+                    .dimensions-grid
+                        each chart in charts.slice(0, 4)
+                            include includes/sections/dimensions-chart-card.pug
+
+                section.dimensions-group(aria-labelledby='catalog-hydraulic-title')
+                    h2#catalog-hydraulic-title.dimensions-group-title(data-i18n='dimensions.hydraulic', data-en='Hydraulic Seal Size Charts', data-zh='液压密封件规格表') Hydraulic Seal Size Charts
+                    .dimensions-grid
+                        each chart in charts.slice(4)
+                            include includes/sections/dimensions-chart-card.pug
         include includes/site-footer.pug

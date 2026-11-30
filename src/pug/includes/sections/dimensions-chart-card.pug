@@ -1,0 +1,17 @@
+article.dimensions-chart-card
+    if chart.pdf
+        a.dimensions-chart-main(href=chart.pdf, target='_blank', rel='noopener', aria-label=`View ${chart.titleEn} PDF`)
+            h3(data-i18n=`dimensions.${chart.key}.title`, data-en=chart.titleEn, data-zh=chart.titleZh)= chart.titleEn
+            p.dimensions-chart-subtitle= chart.titleEn
+    else
+        .dimensions-chart-main
+            h3(data-i18n=`dimensions.${chart.key}.title`, data-en=chart.titleEn, data-zh=chart.titleZh)= chart.titleEn
+            p.dimensions-chart-subtitle= chart.titleEn
+    .dimensions-chart-footer
+        span.dimensions-pdf-label PDF
+        if chart.pdf
+            a.dimensions-chart-download(href=chart.pdf, download, aria-label=`Download ${chart.titleEn} PDF`)
+                i.fa-solid.fa-download(aria-hidden='true')
+        else
+            span.dimensions-chart-download.dimensions-chart-download-inactive(aria-hidden='true')
+                i.fa-solid.fa-download
