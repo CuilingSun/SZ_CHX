@@ -3,12 +3,33 @@
 // 
 
 window.addEventListener('DOMContentLoaded', event => {
-    const languageStorageKey = 'site-language';
     const productReturnStorageKey = 'product-page-return-context';
     const productRestoreParam = 'restore-product-scroll';
     const languageToggle = document.getElementById('languageToggle');
 
-    const applyLanguage = function (language) {
+    const pageUrlWithLanguage = function (path, language) {
+        const url = new URL(path, window.location.href);
+        if (language === 'en') {
+            url.searchParams.set('lang', 'en');
+        } else {
+            url.searchParams.delete('lang');
+        }
+        return `${url.pathname}${url.search}${url.hash}`;
+    };
+
+    const updateInternalPageLinks = function (language) {
+        document.querySelectorAll('a[href]').forEach((link) => {
+            const href = link.getAttribute('href');
+            if (!href || href.startsWith('#') || link.hasAttribute('download')) return;
+
+            const url = new URL(href, window.location.href);
+            if (url.origin !== window.location.origin || !/\.html$/i.test(url.pathname)) return;
+
+            link.setAttribute('href', pageUrlWithLanguage(href, language));
+        });
+    };
+
+    const applyLanguage = function (language, updateUrl = false) {
         const normalizedLanguage = language === 'zh' ? 'zh' : 'en';
         document.documentElement.lang = normalizedLanguage === 'zh' ? 'zh-CN' : 'en';
 
@@ -34,7 +55,10 @@ window.addEventListener('DOMContentLoaded', event => {
             document.title = normalizedLanguage === 'zh' ? document.body.dataset.titleZh : document.body.dataset.titleEn;
         }
 
-        localStorage.setItem(languageStorageKey, normalizedLanguage);
+        updateInternalPageLinks(normalizedLanguage);
+        if (updateUrl) {
+            window.history.replaceState(window.history.state, '', pageUrlWithLanguage(window.location.href, normalizedLanguage));
+        }
         document.documentElement.classList.remove('language-pending');
     };
 
@@ -80,13 +104,13 @@ window.addEventListener('DOMContentLoaded', event => {
         });
     });
 
-    const savedLanguage = localStorage.getItem(languageStorageKey);
-    applyLanguage(savedLanguage || 'en');
+    const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+    applyLanguage(requestedLanguage === 'en' ? 'en' : 'zh');
 
     if (languageToggle) {
         languageToggle.addEventListener('click', () => {
             const nextLanguage = document.documentElement.lang === 'zh-CN' ? 'en' : 'zh';
-            applyLanguage(nextLanguage);
+            applyLanguage(nextLanguage, true);
         });
     }
 
@@ -224,7 +248,7 @@ window.addEventListener('DOMContentLoaded', event => {
                         setProductDirectoryActive(returnContext.activeKey);
                     }
 
-                    window.history.replaceState({}, '', restoreUrl);
+                    window.history.replaceState({}, '', pageUrlWithLanguage(restoreUrl, document.documentElement.lang === 'en' ? 'en' : 'zh'));
                     sessionStorage.removeItem(productReturnStorageKey);
                 });
             } catch (error) {
@@ -248,7 +272,7 @@ window.addEventListener('DOMContentLoaded', event => {
             try {
                 const returnContext = JSON.parse(savedReturnContext);
                 const hash = returnContext.activeKey ? `#${returnContext.activeKey}` : '';
-                window.location.href = `${returnContext.path}?${productRestoreParam}=1${hash}`;
+                window.location.href = pageUrlWithLanguage(`${returnContext.path}?${productRestoreParam}=1${hash}`, document.documentElement.lang === 'en' ? 'en' : 'zh');
             } catch (error) {
                 sessionStorage.removeItem(productReturnStorageKey);
                 window.location.href = productBackLink.getAttribute('href') || 'products.html';

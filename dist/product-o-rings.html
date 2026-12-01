@@ -8,13 +8,11 @@
         <title>CHX - O-Rings</title>
         <script>
             (function () {
-                try {
-                    var savedLanguage = localStorage.getItem('site-language');
-                    if (savedLanguage === 'zh') {
-                        document.documentElement.lang = 'zh-CN';
-                        document.documentElement.classList.add('language-pending');
-                    }
-                } catch (error) {}
+                var language = new URLSearchParams(window.location.search).get('lang');
+                if (language !== 'en') {
+                    document.documentElement.lang = 'zh-CN';
+                    document.documentElement.classList.add('language-pending');
+                }
             })();
         </script>
         <!-- Favicon-->
